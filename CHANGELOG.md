@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+* Logo and icon (SVG, PNG, ICO) in `docs/media/logo`, shown at the top of the README.
+* CI: `actions/checkout` v7, which checks out repositories with SHA-256 object names.
+
 ## 0.2.0b1 (2026-12-10)
 
 First public beta.

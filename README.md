@@ -1,3 +1,10 @@
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/media/logo/logo-dark.svg">
+  <img src="docs/media/logo/logo.svg" alt="netbox-ixpmanager" width="520">
+</picture>
+</div>
+
 # NetBox IXP Manager Plugin
 
 The IXP Manager plugin brings the member data of an Internet Exchange from [IXP Manager](https://www.ixpmanager.org/)

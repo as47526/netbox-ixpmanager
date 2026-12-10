@@ -1,0 +1,16 @@
+{
+  "vlans": [
+    {
+      "config_name": "PRIVATE-VLAN-01",
+      "name": "PRIVATE-VLAN-01",
+      "private": true,
+      "tag": 601
+    },
+    {
+      "config_name": "ExampleIX_Peering_LAN",
+      "name": "ExampleIX Peering LAN",
+      "private": false,
+      "tag": 600
+    }
+  ]
+}

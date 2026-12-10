@@ -1,0 +1,1373 @@
+{
+  "generator": "IXP Manager v7.5.0",
+  "ixp_list": [
+    {
+      "billing_contact_hours": "8x5",
+      "billing_email": "contact-002@example.net",
+      "billing_phone": "+49 000 000001",
+      "country": "DE",
+      "emergency_contact_hours": "24x7",
+      "emergency_email": "contact-001@example.net",
+      "emergency_phone": "+49 000 000001",
+      "ixf_id": 1000,
+      "ixp_id": 3,
+      "name": "ExampleIX",
+      "peering_policy_list": [
+        "open",
+        "selective",
+        "mandatory",
+        "closed"
+      ],
+      "peeringdb_id": 4000,
+      "shortname": "ExampleIX",
+      "support_contact_hours": "24x7",
+      "support_email": "contact-001@example.net",
+      "support_phone": "+49 000 000001",
+      "switch": [
+        {
+          "city": "Example City",
+          "colo": "Datacenter 1",
+          "country": "DE",
+          "id": 1,
+          "manufacturer": "Juniper Networks",
+          "model": null,
+          "name": "sw10-01.dc1",
+          "pdb_facility_id": 101,
+          "software": ""
+        },
+        {
+          "city": "Example City",
+          "colo": "Datacenter 2",
+          "country": "DE",
+          "id": 3,
+          "manufacturer": "Juniper Networks",
+          "model": null,
+          "name": "sw10-01.dc2",
+          "pdb_facility_id": 102,
+          "software": ""
+        },
+        {
+          "city": "Example City",
+          "colo": "Datacenter 3",
+          "country": "DE",
+          "id": 4,
+          "manufacturer": "Juniper Networks",
+          "model": "ex4550-32f",
+          "name": "sw10-01.dc3",
+          "pdb_facility_id": 103,
+          "software": "JUNOS 21.4R3"
+        },
+        {
+          "city": "Example City",
+          "colo": "Datacenter 2",
+          "country": "DE",
+          "id": 5,
+          "manufacturer": "Juniper Networks",
+          "model": "QFX5200-32C-AFI",
+          "name": "sw100-01.dc2",
+          "pdb_facility_id": 102,
+          "software": ""
+        },
+        {
+          "city": "Example City",
+          "colo": "Datacenter 3",
+          "country": "DE",
+          "id": 6,
+          "manufacturer": "Juniper Networks",
+          "model": "QFX5200-32C-AFI",
+          "name": "sw100-01.dc3",
+          "pdb_facility_id": 103,
+          "software": ""
+        },
+        {
+          "city": "Example City",
+          "colo": "Datacenter 3",
+          "country": "DE",
+          "id": 7,
+          "manufacturer": "Juniper Networks",
+          "model": "QFX5100-32Q-AFI",
+          "name": "sw40-01.dc3",
+          "pdb_facility_id": 103,
+          "software": ""
+        },
+        {
+          "city": "Example City",
+          "colo": "Datacenter 3",
+          "country": "DE",
+          "id": 8,
+          "manufacturer": "Proxmox",
+          "model": "vSwitch",
+          "name": "v-sw01.dc3",
+          "pdb_facility_id": 103,
+          "software": ""
+        },
+        {
+          "city": "Example City",
+          "colo": "Datacenter 1",
+          "country": "DE",
+          "id": 9,
+          "manufacturer": "Juniper Networks",
+          "model": "QFX5200-32C-AFI",
+          "name": "sw100-01.dc1",
+          "pdb_facility_id": 101,
+          "software": ""
+        },
+        {
+          "city": "Example City",
+          "colo": "Datacenter 4",
+          "country": "DE",
+          "id": 12,
+          "manufacturer": "Juniper Networks",
+          "model": "QFX5200-32C",
+          "name": "sw100-01.dc4",
+          "pdb_facility_id": 104,
+          "software": ""
+        },
+        {
+          "city": "Example City",
+          "colo": "Datacenter 1",
+          "country": "DE",
+          "id": 13,
+          "manufacturer": "Proxmox",
+          "model": null,
+          "name": "v-sw01.dc1",
+          "pdb_facility_id": 101,
+          "software": ""
+        },
+        {
+          "city": "Example City",
+          "colo": "Datacenter 4",
+          "country": "DE",
+          "id": 14,
+          "manufacturer": "Proxmox",
+          "model": null,
+          "name": "v-sw01.dc4",
+          "pdb_facility_id": 104,
+          "software": ""
+        }
+      ],
+      "url": "https://example.net/link-001",
+      "vlan": [
+        {
+          "id": 1,
+          "ipv4": {
+            "looking_glass_urls": [
+              "https://example.net/link-002"
+            ],
+            "mask_length": 26,
+            "prefix": "198.18.0.0"
+          },
+          "ipv6": {
+            "looking_glass_urls": [
+              "https://example.net/link-002"
+            ],
+            "mask_length": 64,
+            "prefix": "2001:db8::"
+          },
+          "name": "ExampleIX Peering LAN"
+        }
+      ]
+    }
+  ],
+  "member_list": [
+    {
+      "asnum": 4200000001,
+      "connection_list": [
+        {
+          "if_list": [
+            {
+              "if_speed": 10000,
+              "switch_id": 14
+            }
+          ],
+          "ixp_id": 3,
+          "state": "active",
+          "vlan_list": [
+            {
+              "ipv4": {
+                "address": "198.18.0.13",
+                "as_macro": "AS4200000001",
+                "mac_addresses": [
+                  "02:00:00:00:00:01"
+                ],
+                "max_prefix": 10,
+                "routeserver": true
+              },
+              "ipv6": {
+                "address": "2001:db8::c122:cbcd",
+                "as_macro": "AS4200000001",
+                "mac_addresses": [
+                  "02:00:00:00:00:01"
+                ],
+                "max_prefix": 10,
+                "routeserver": true
+              },
+              "vlan_id": 1
+            }
+          ]
+        }
+      ],
+      "member_since": "2020-01-01T00:00:00Z",
+      "member_type": "peering",
+      "name": "Member 001",
+      "peering_policy": "open",
+      "url": "https://example.net/link-003"
+    },
+    {
+      "asnum": 4200000002,
+      "connection_list": [
+        {
+          "if_list": [
+            {
+              "if_speed": 40000,
+              "switch_id": 9
+            }
+          ],
+          "ixp_id": 3,
+          "state": "active",
+          "vlan_list": [
+            {
+              "ipv4": {
+                "address": "198.18.0.26",
+                "as_macro": "AS-MEMBER-001",
+                "mac_addresses": [
+                  "02:00:00:00:00:02"
+                ],
+                "max_prefix": 600,
+                "routeserver": true
+              },
+              "ipv6": {
+                "address": "2001:db8::c122:cbdb",
+                "as_macro": "AS-MEMBER-001",
+                "mac_addresses": [
+                  "02:00:00:00:00:02"
+                ],
+                "max_prefix": 600,
+                "routeserver": true
+              },
+              "vlan_id": 1
+            }
+          ]
+        }
+      ],
+      "member_since": "2020-02-01T00:00:00Z",
+      "member_type": "peering",
+      "name": "Member 002",
+      "peering_policy": "open",
+      "url": "https://example.net/link-004"
+    },
+    {
+      "asnum": 4200000003,
+      "connection_list": [
+        {
+          "if_list": [
+            {
+              "if_speed": 100000,
+              "switch_id": 9
+            }
+          ],
+          "ixp_id": 3,
+          "state": "active",
+          "vlan_list": [
+            {
+              "ipv4": {
+                "address": "198.18.0.17",
+                "as_macro": "AS-MEMBER-002",
+                "mac_addresses": [
+                  "02:00:00:00:00:03"
+                ],
+                "max_prefix": 1200,
+                "routeserver": true
+              },
+              "ipv6": {
+                "address": "2001:db8::c122:cbd1",
+                "as_macro": "AS-MEMBER-002",
+                "mac_addresses": [
+                  "02:00:00:00:00:03"
+                ],
+                "max_prefix": 1200,
+                "routeserver": true
+              },
+              "vlan_id": 1
+            }
+          ]
+        }
+      ],
+      "member_since": "2020-03-01T00:00:00Z",
+      "member_type": "peering",
+      "name": "Member 003",
+      "peering_policy": "open",
+      "url": "https://example.net/link-005"
+    },
+    {
+      "asnum": 4200000004,
+      "connection_list": [
+        {
+          "if_list": [
+            {
+              "if_speed": 100000,
+              "switch_id": 9
+            }
+          ],
+          "ixp_id": 3,
+          "state": "active",
+          "vlan_list": [
+            {
+              "ipv4": {
+                "address": "198.18.0.23",
+                "as_macro": "AS-MEMBER-003",
+                "mac_addresses": [
+                  "02:00:00:00:00:04"
+                ],
+                "max_prefix": 30000,
+                "routeserver": true
+              },
+              "ipv6": {
+                "address": "2001:db8::c122:cbd7",
+                "as_macro": "AS-MEMBER-003",
+                "mac_addresses": [
+                  "02:00:00:00:00:04"
+                ],
+                "max_prefix": 30000,
+                "routeserver": true
+              },
+              "vlan_id": 1
+            }
+          ]
+        }
+      ],
+      "member_since": "2020-04-01T00:00:00Z",
+      "member_type": "peering",
+      "name": "Member 004",
+      "peering_policy": "selective",
+      "url": "https://example.net/link-006"
+    },
+    {
+      "asnum": 4200000005,
+      "connection_list": [
+        {
+          "if_list": [
+            {
+              "if_speed": 10000,
+              "switch_id": 1
+            }
+          ],
+          "ixp_id": 3,
+          "state": "active",
+          "vlan_list": [
+            {
+              "ipv4": {
+                "address": "198.18.0.7",
+                "as_macro": "AS-MEMBER-004",
+                "mac_addresses": [
+                  "02:00:00:00:00:05"
+                ],
+                "max_prefix": 24,
+                "routeserver": true
+              },
+              "ipv6": {
+                "address": "2001:db8::c122:cbc7",
+                "as_macro": "AS-MEMBER-004",
+                "mac_addresses": [
+                  "02:00:00:00:00:05"
+                ],
+                "max_prefix": 24,
+                "routeserver": true
+              },
+              "vlan_id": 1
+            }
+          ]
+        }
+      ],
+      "member_since": "2020-05-01T00:00:00Z",
+      "member_type": "peering",
+      "name": "Member 005",
+      "peering_policy": "open",
+      "url": "https://example.net/link-007"
+    },
+    {
+      "asnum": 4200000006,
+      "connection_list": [
+        {
+          "if_list": [
+            {
+              "if_speed": 40000,
+              "switch_id": 1
+            }
+          ],
+          "ixp_id": 3,
+          "state": "active",
+          "vlan_list": [
+            {
+              "ipv4": {
+                "address": "198.18.0.6",
+                "as_macro": "AS-MEMBER-005",
+                "mac_addresses": [
+                  "02:00:00:00:00:06"
+                ],
+                "max_prefix": 1024,
+                "routeserver": true
+              },
+              "ipv6": {
+                "address": "2001:db8::c122:cbc6",
+                "as_macro": "AS-MEMBER-005",
+                "mac_addresses": [
+                  "02:00:00:00:00:06"
+                ],
+                "max_prefix": 1024,
+                "routeserver": true
+              },
+              "vlan_id": 1
+            }
+          ]
+        },
+        {
+          "if_list": [
+            {
+              "if_speed": 100000,
+              "switch_id": 6
+            }
+          ],
+          "ixp_id": 3,
+          "state": "active",
+          "vlan_list": [
+            {
+              "ipv4": {
+                "address": "198.18.0.18",
+                "as_macro": "AS-MEMBER-005",
+                "mac_addresses": [
+                  "02:00:00:00:00:07"
+                ],
+                "max_prefix": 1024,
+                "routeserver": true
+              },
+              "ipv6": {
+                "address": "2001:db8::c122:cbd2",
+                "as_macro": "AS-MEMBER-005",
+                "mac_addresses": [
+                  "02:00:00:00:00:07"
+                ],
+                "max_prefix": 1024,
+                "routeserver": true
+              },
+              "vlan_id": 1
+            }
+          ]
+        }
+      ],
+      "member_since": "2020-06-01T00:00:00Z",
+      "member_type": "peering",
+      "name": "Member 006",
+      "peering_policy": "open",
+      "url": "https://example.net/link-008"
+    },
+    {
+      "asnum": 4200000007,
+      "connection_list": [
+        {
+          "if_list": [
+            {
+              "if_speed": 1000,
+              "switch_id": 1
+            }
+          ],
+          "ixp_id": 3,
+          "state": "active",
+          "vlan_list": [
+            {
+              "ipv6": {
+                "address": "2001:db8::c122:cbd9",
+                "as_macro": "AS-MEMBER-006",
+                "mac_addresses": [
+                  "02:00:00:00:00:08"
+                ],
+                "max_prefix": 12,
+                "routeserver": true
+              },
+              "vlan_id": 1
+            }
+          ]
+        }
+      ],
+      "member_since": "2020-07-01T00:00:00Z",
+      "member_type": "peering",
+      "name": "Member 007",
+      "peering_policy": "open",
+      "url": "https://example.net/link-009"
+    },
+    {
+      "asnum": 4200000008,
+      "connection_list": [
+        {
+          "if_list": [
+            {
+              "if_speed": 100000,
+              "switch_id": 9
+            }
+          ],
+          "ixp_id": 3,
+          "state": "active",
+          "vlan_list": [
+            {
+              "ipv4": {
+                "address": "198.18.0.27",
+                "as_macro": "AS4200000008",
+                "mac_addresses": [
+                  "02:00:00:00:00:09"
+                ],
+                "max_prefix": 50,
+                "routeserver": true
+              },
+              "ipv6": {
+                "address": "2001:db8::c122:cbde",
+                "as_macro": "AS4200000008",
+                "mac_addresses": [
+                  "02:00:00:00:00:09"
+                ],
+                "max_prefix": 50,
+                "routeserver": true
+              },
+              "vlan_id": 1
+            }
+          ]
+        }
+      ],
+      "member_since": "2020-08-01T00:00:00Z",
+      "member_type": "peering",
+      "name": "Member 008",
+      "peering_policy": "open",
+      "url": "https://example.net/link-010"
+    },
+    {
+      "asnum": 4200000009,
+      "connection_list": [
+        {
+          "if_list": [
+            {
+              "if_speed": 10000,
+              "switch_id": 9
+            }
+          ],
+          "ixp_id": 3,
+          "state": "active",
+          "vlan_list": [
+            {
+              "ipv4": {
+                "address": "198.18.0.20",
+                "as_macro": "AS-MEMBER-007",
+                "mac_addresses": [
+                  "02:00:00:00:00:0a"
+                ],
+                "max_prefix": 50,
+                "routeserver": true
+              },
+              "ipv6": {
+                "address": "2001:db8::c122:cbd4",
+                "as_macro": "AS-MEMBER-007",
+                "mac_addresses": [
+                  "02:00:00:00:00:0a"
+                ],
+                "max_prefix": 50,
+                "routeserver": true
+              },
+              "vlan_id": 1
+            }
+          ]
+        }
+      ],
+      "member_since": "2020-02-01T00:00:00Z",
+      "member_type": "peering",
+      "name": "Member 009",
+      "peering_policy": "open",
+      "url": "https://example.net/link-011"
+    },
+    {
+      "asnum": 4200000010,
+      "connection_list": [
+        {
+          "if_list": [
+            {
+              "if_speed": 1000,
+              "switch_id": 1
+            }
+          ],
+          "ixp_id": 3,
+          "state": "active",
+          "vlan_list": [
+            {
+              "ipv4": {
+                "address": "198.18.0.22",
+                "as_macro": "AS-MEMBER-008",
+                "mac_addresses": [
+                  "02:00:00:00:00:0b"
+                ],
+                "max_prefix": 12,
+                "routeserver": true
+              },
+              "ipv6": {
+                "address": "2001:db8::c122:cbd6",
+                "as_macro": "AS-MEMBER-008",
+                "mac_addresses": [
+                  "02:00:00:00:00:0b"
+                ],
+                "max_prefix": 12,
+                "routeserver": true
+              },
+              "vlan_id": 1
+            }
+          ]
+        }
+      ],
+      "member_since": "2020-09-01T00:00:00Z",
+      "member_type": "peering",
+      "name": "Member 010",
+      "peering_policy": "open",
+      "url": "https://example.net/link-012"
+    },
+    {
+      "asnum": 4200000011,
+      "connection_list": [
+        {
+          "if_list": [
+            {
+              "if_speed": 100000,
+              "switch_id": 9
+            }
+          ],
+          "ixp_id": 3,
+          "state": "active",
+          "vlan_list": [
+            {
+              "ipv4": {
+                "address": "198.18.0.19",
+                "as_macro": "AS-MEMBER-009",
+                "mac_addresses": [],
+                "max_prefix": 25,
+                "routeserver": true
+              },
+              "ipv6": {
+                "address": "2001:db8::c122:cbd3",
+                "as_macro": "AS-MEMBER-010",
+                "mac_addresses": [],
+                "max_prefix": 50,
+                "routeserver": true
+              },
+              "vlan_id": 1
+            }
+          ]
+        }
+      ],
+      "member_since": "2020-10-01T00:00:00Z",
+      "member_type": "peering",
+      "name": "Member 011",
+      "peering_policy": "open",
+      "url": "https://example.net/link-013"
+    },
+    {
+      "asnum": 4200000012,
+      "connection_list": [
+        {
+          "if_list": [
+            {
+              "if_speed": 40000,
+              "switch_id": 9
+            }
+          ],
+          "ixp_id": 3,
+          "state": "active",
+          "vlan_list": [
+            {
+              "ipv4": {
+                "address": "198.18.0.28",
+                "as_macro": "AS-MEMBER-011",
+                "mac_addresses": [
+                  "02:00:00:00:00:0c"
+                ],
+                "max_prefix": 17,
+                "routeserver": true
+              },
+              "ipv6": {
+                "address": "2001:db8::c122:cbdf",
+                "as_macro": "AS-MEMBER-011",
+                "mac_addresses": [
+                  "02:00:00:00:00:0c"
+                ],
+                "max_prefix": 17,
+                "routeserver": true
+              },
+              "vlan_id": 1
+            }
+          ]
+        }
+      ],
+      "member_since": "2020-11-01T00:00:00Z",
+      "member_type": "peering",
+      "name": "Member 012",
+      "peering_policy": "open",
+      "url": "https://example.net/link-014"
+    },
+    {
+      "asnum": 4200000013,
+      "connection_list": [
+        {
+          "if_list": [
+            {
+              "if_speed": 100000,
+              "switch_id": 1
+            }
+          ],
+          "ixp_id": 3,
+          "state": "active",
+          "vlan_list": [
+            {
+              "ipv4": {
+                "address": "198.18.0.12",
+                "as_macro": "AS4200000013",
+                "mac_addresses": [
+                  "02:00:00:00:00:0d"
+                ],
+                "max_prefix": 500,
+                "routeserver": true
+              },
+              "ipv6": {
+                "address": "2001:db8::c122:cbcc",
+                "as_macro": "AS4200000013",
+                "mac_addresses": [
+                  "02:00:00:00:00:0d"
+                ],
+                "max_prefix": 500,
+                "routeserver": true
+              },
+              "vlan_id": 1
+            }
+          ]
+        }
+      ],
+      "member_since": "2020-12-01T00:00:00Z",
+      "member_type": "peering",
+      "name": "Member 013",
+      "peering_policy": "open",
+      "url": "https://example.net/link-015"
+    },
+    {
+      "asnum": 4200000014,
+      "connection_list": [
+        {
+          "if_list": [
+            {
+              "if_speed": 10000,
+              "switch_id": 1
+            }
+          ],
+          "ixp_id": 3,
+          "state": "active",
+          "vlan_list": [
+            {
+              "ipv6": {
+                "address": "2001:db8::1:8",
+                "as_macro": "AS-MEMBER-012",
+                "mac_addresses": [
+                  "02:00:00:00:00:0e"
+                ],
+                "max_prefix": 50,
+                "routeserver": true
+              },
+              "vlan_id": 1
+            }
+          ]
+        }
+      ],
+      "member_since": "2021-01-01T00:00:00Z",
+      "member_type": "peering",
+      "name": "Member 014",
+      "peering_policy": "open",
+      "url": null
+    },
+    {
+      "asnum": 4200000015,
+      "connection_list": [
+        {
+          "if_list": [
+            {
+              "if_speed": 10000,
+              "switch_id": 1
+            }
+          ],
+          "ixp_id": 3,
+          "state": "active",
+          "vlan_list": [
+            {
+              "ipv4": {
+                "address": "198.18.0.15",
+                "as_macro": "AS-MEMBER-013",
+                "mac_addresses": [
+                  "02:00:00:00:00:0f"
+                ],
+                "max_prefix": 60,
+                "routeserver": true
+              },
+              "ipv6": {
+                "address": "2001:db8::c122:cbcf",
+                "as_macro": "AS-MEMBER-013",
+                "mac_addresses": [
+                  "02:00:00:00:00:0f"
+                ],
+                "max_prefix": 60,
+                "routeserver": true
+              },
+              "vlan_id": 1
+            }
+          ]
+        }
+      ],
+      "member_since": "2021-02-01T00:00:00Z",
+      "member_type": "peering",
+      "name": "Member 015",
+      "peering_policy": "open",
+      "url": "https://example.net/link-016"
+    },
+    {
+      "asnum": 4200000016,
+      "connection_list": [
+        {
+          "if_list": [
+            {
+              "if_speed": 10000,
+              "switch_id": 1
+            }
+          ],
+          "ixp_id": 3,
+          "state": "active",
+          "vlan_list": [
+            {
+              "ipv6": {
+                "address": "2001:db8::1:7",
+                "as_macro": "AS-MEMBER-014",
+                "mac_addresses": [
+                  "02:00:00:00:00:10"
+                ],
+                "max_prefix": 50,
+                "routeserver": true
+              },
+              "vlan_id": 1
+            }
+          ]
+        }
+      ],
+      "member_since": "2021-03-01T00:00:00Z",
+      "member_type": "peering",
+      "name": "Member 016",
+      "peering_policy": "open",
+      "url": "https://example.net/link-017"
+    },
+    {
+      "asnum": 4200000017,
+      "connection_list": [
+        {
+          "if_list": [
+            {
+              "if_speed": 10000,
+              "switch_id": 1
+            }
+          ],
+          "ixp_id": 3,
+          "state": "active",
+          "vlan_list": [
+            {
+              "ipv6": {
+                "address": "2001:db8::1:5",
+                "as_macro": "AS-MEMBER-015",
+                "mac_addresses": [
+                  "02:00:00:00:00:11"
+                ],
+                "routeserver": true
+              },
+              "vlan_id": 1
+            }
+          ]
+        }
+      ],
+      "member_since": "2021-04-01T00:00:00Z",
+      "member_type": "peering",
+      "name": "Member 017",
+      "peering_policy": "open",
+      "url": null
+    },
+    {
+      "asnum": 4200000018,
+      "connection_list": [
+        {
+          "if_list": [
+            {
+              "if_speed": 10000,
+              "switch_id": 1
+            }
+          ],
+          "ixp_id": 3,
+          "state": "active",
+          "vlan_list": [
+            {
+              "ipv6": {
+                "address": "2001:db8::1:6",
+                "as_macro": "AS-MEMBER-016",
+                "mac_addresses": [],
+                "max_prefix": 50,
+                "routeserver": true
+              },
+              "vlan_id": 1
+            }
+          ]
+        }
+      ],
+      "member_since": "2021-04-01T00:00:00Z",
+      "member_type": "peering",
+      "name": "Member 018",
+      "peering_policy": "open",
+      "url": "https://example.net/link-018"
+    },
+    {
+      "asnum": 4200000019,
+      "connection_list": [
+        {
+          "if_list": [
+            {
+              "if_speed": 10000,
+              "switch_id": 1
+            }
+          ],
+          "ixp_id": 3,
+          "state": "active",
+          "vlan_list": [
+            {
+              "ipv6": {
+                "address": "2001:db8::1:4",
+                "as_macro": "AS-MEMBER-017",
+                "mac_addresses": [
+                  "02:00:00:00:00:12"
+                ],
+                "max_prefix": 50,
+                "routeserver": true
+              },
+              "vlan_id": 1
+            }
+          ]
+        }
+      ],
+      "member_since": "2021-05-01T00:00:00Z",
+      "member_type": "peering",
+      "name": "Member 019",
+      "peering_policy": "open",
+      "url": "https://example.net/link-019"
+    },
+    {
+      "asnum": 4200000020,
+      "connection_list": [
+        {
+          "if_list": [
+            {
+              "if_speed": 10000,
+              "switch_id": 1
+            }
+          ],
+          "ixp_id": 3,
+          "state": "active",
+          "vlan_list": [
+            {
+              "ipv4": {
+                "address": "198.18.0.29",
+                "mac_addresses": [
+                  "02:00:00:00:00:13"
+                ],
+                "max_prefix": 0,
+                "routeserver": true
+              },
+              "ipv6": {
+                "address": "2001:db8::1:3",
+                "as_macro": "AS-MEMBER-018",
+                "mac_addresses": [
+                  "02:00:00:00:00:13"
+                ],
+                "max_prefix": 0,
+                "routeserver": true
+              },
+              "vlan_id": 1
+            }
+          ]
+        }
+      ],
+      "member_since": "2021-06-01T00:00:00Z",
+      "member_type": "peering",
+      "name": "Member 020",
+      "peering_policy": "open",
+      "url": "https://example.net/link-020"
+    },
+    {
+      "asnum": 4200000021,
+      "connection_list": [
+        {
+          "if_list": [
+            {
+              "if_speed": 10000,
+              "switch_id": 4
+            }
+          ],
+          "ixp_id": 3,
+          "state": "active",
+          "vlan_list": [
+            {
+              "ipv4": {
+                "address": "198.18.0.4",
+                "mac_addresses": [
+                  "02:00:00:00:00:14"
+                ],
+                "max_prefix": 0,
+                "routeserver": false
+              },
+              "ipv6": {
+                "address": "2001:db8::c122:cbc4",
+                "mac_addresses": [
+                  "02:00:00:00:00:14"
+                ],
+                "max_prefix": 0,
+                "routeserver": false
+              },
+              "vlan_id": 1
+            }
+          ]
+        },
+        {
+          "if_list": [
+            {
+              "if_speed": 10000,
+              "switch_id": 1
+            }
+          ],
+          "ixp_id": 3,
+          "state": "active",
+          "vlan_list": [
+            {
+              "ipv4": {
+                "address": "198.18.0.5",
+                "mac_addresses": [
+                  "02:00:00:00:00:15"
+                ],
+                "max_prefix": 0,
+                "routeserver": false
+              },
+              "ipv6": {
+                "address": "2001:db8::c122:cbc5",
+                "mac_addresses": [
+                  "02:00:00:00:00:15"
+                ],
+                "max_prefix": 0,
+                "routeserver": false
+              },
+              "vlan_id": 1
+            }
+          ]
+        },
+        {
+          "if_list": [
+            {
+              "if_speed": 10000,
+              "switch_id": 12
+            }
+          ],
+          "ixp_id": 3,
+          "state": "active",
+          "vlan_list": [
+            {
+              "ipv4": {
+                "address": "198.18.0.62",
+                "mac_addresses": [
+                  "02:00:00:00:00:16"
+                ],
+                "max_prefix": 0,
+                "routeserver": false
+              },
+              "ipv6": {
+                "address": "2001:db8::c122:cbfe",
+                "mac_addresses": [
+                  "02:00:00:00:00:16"
+                ],
+                "max_prefix": 0,
+                "routeserver": false
+              },
+              "vlan_id": 1
+            }
+          ]
+        },
+        {
+          "if_list": [
+            {
+              "if_speed": 10000,
+              "switch_id": 14
+            }
+          ],
+          "ixp_id": 3,
+          "state": "active",
+          "vlan_list": [
+            {
+              "ipv4": {
+                "address": "198.18.0.8",
+                "mac_addresses": [
+                  "02:00:00:00:00:17",
+                  "02:00:00:00:00:18"
+                ],
+                "max_prefix": 0,
+                "routeserver": false,
+                "services": [
+                  {
+                    "daemon": "Bird v2",
+                    "daemon_version": "2.20.0",
+                    "os": "Debian Linux",
+                    "os_version": "13",
+                    "type": "ixroutecollector"
+                  }
+                ]
+              },
+              "ipv6": {
+                "address": "2001:db8::c122:cbc8",
+                "mac_addresses": [
+                  "02:00:00:00:00:17",
+                  "02:00:00:00:00:18"
+                ],
+                "max_prefix": 0,
+                "routeserver": false,
+                "services": [
+                  {
+                    "daemon": "Bird v2",
+                    "daemon_version": "2.20.0",
+                    "os": "Debian Linux",
+                    "os_version": "13",
+                    "type": "ixroutecollector"
+                  }
+                ]
+              },
+              "vlan_id": 1
+            }
+          ]
+        }
+      ],
+      "member_since": "2021-08-01T00:00:00Z",
+      "member_type": "ixp",
+      "name": "Member 021",
+      "peering_policy": "open",
+      "url": "https://example.net/link-021"
+    },
+    {
+      "asnum": 4200000021,
+      "connection_list": [
+        {
+          "if_list": [
+            {
+              "if_speed": 10000,
+              "switch_id": 6
+            }
+          ],
+          "ixp_id": 3,
+          "state": "active",
+          "vlan_list": [
+            {
+              "ipv4": {
+                "address": "198.18.0.1",
+                "as_macro": "AS-MEMBER-019",
+                "mac_addresses": [
+                  "02:00:00:00:00:19",
+                  "02:00:00:00:00:1a"
+                ],
+                "max_prefix": 200000,
+                "routeserver": false,
+                "services": [
+                  {
+                    "daemon": "Bird v2",
+                    "daemon_version": "2.0.12",
+                    "os": "Debian Linux",
+                    "os_version": "12",
+                    "type": "ixrouteserver"
+                  }
+                ]
+              },
+              "ipv6": {
+                "address": "2001:db8::c122:cbc1",
+                "as_macro": "AS-MEMBER-019",
+                "mac_addresses": [
+                  "02:00:00:00:00:19",
+                  "02:00:00:00:00:1a"
+                ],
+                "max_prefix": 200000,
+                "routeserver": false,
+                "services": [
+                  {
+                    "daemon": "Bird v2",
+                    "daemon_version": "2.0.0",
+                    "os": "Debian Linux",
+                    "os_version": "12",
+                    "type": "ixrouteserver"
+                  }
+                ]
+              },
+              "vlan_id": 1
+            }
+          ]
+        },
+        {
+          "if_list": [
+            {
+              "if_speed": 10000,
+              "switch_id": 12
+            }
+          ],
+          "ixp_id": 3,
+          "state": "active",
+          "vlan_list": [
+            {
+              "ipv4": {
+                "address": "198.18.0.2",
+                "as_macro": "AS-MEMBER-019",
+                "mac_addresses": [
+                  "02:00:00:00:00:1b",
+                  "02:00:00:00:00:1c"
+                ],
+                "max_prefix": 200000,
+                "routeserver": false,
+                "services": [
+                  {
+                    "daemon": "Bird v2",
+                    "daemon_version": "2.0.12",
+                    "os": "Debian Linux",
+                    "os_version": "12",
+                    "type": "ixrouteserver"
+                  }
+                ]
+              },
+              "ipv6": {
+                "address": "2001:db8::c122:cbc2",
+                "as_macro": "AS-MEMBER-019",
+                "mac_addresses": [
+                  "02:00:00:00:00:1b",
+                  "02:00:00:00:00:1c"
+                ],
+                "max_prefix": 200000,
+                "routeserver": false,
+                "services": [
+                  {
+                    "daemon": "Bird v2",
+                    "daemon_version": "2.0.12",
+                    "os": "Debian Linux",
+                    "os_version": "12",
+                    "type": "ixrouteserver"
+                  }
+                ]
+              },
+              "vlan_id": 1
+            }
+          ]
+        },
+        {
+          "if_list": [
+            {
+              "if_speed": 10000,
+              "switch_id": 9
+            }
+          ],
+          "ixp_id": 3,
+          "state": "active",
+          "vlan_list": [
+            {
+              "ipv4": {
+                "address": "198.18.0.3",
+                "as_macro": "AS-MEMBER-019",
+                "mac_addresses": [
+                  "02:00:00:00:00:1d",
+                  "02:00:00:00:00:1e"
+                ],
+                "max_prefix": 200000,
+                "routeserver": false,
+                "services": [
+                  {
+                    "daemon": "Bird v2",
+                    "daemon_version": "2.0.12",
+                    "os": "Debian",
+                    "os_version": "12",
+                    "type": "ixrouteserver"
+                  }
+                ]
+              },
+              "ipv6": {
+                "address": "2001:db8::c122:cbc3",
+                "as_macro": "AS-MEMBER-019",
+                "mac_addresses": [
+                  "02:00:00:00:00:1d",
+                  "02:00:00:00:00:1e"
+                ],
+                "max_prefix": 200000,
+                "routeserver": false,
+                "services": [
+                  {
+                    "daemon": "Bird v2",
+                    "daemon_version": "2.0.12",
+                    "os": "Debian",
+                    "os_version": "12",
+                    "type": "ixrouteserver"
+                  }
+                ]
+              },
+              "vlan_id": 1
+            }
+          ]
+        }
+      ],
+      "member_since": "2021-07-01T00:00:00Z",
+      "member_type": "ixp",
+      "name": "Member 022",
+      "peering_policy": "open",
+      "url": "https://example.net/link-021"
+    },
+    {
+      "asnum": 4200000022,
+      "connection_list": [
+        {
+          "if_list": [
+            {
+              "if_speed": 100000,
+              "switch_id": 9
+            }
+          ],
+          "ixp_id": 3,
+          "state": "active",
+          "vlan_list": [
+            {
+              "ipv4": {
+                "address": "198.18.0.21",
+                "as_macro": "AS4200000022",
+                "mac_addresses": [
+                  "02:00:00:00:00:1f"
+                ],
+                "max_prefix": 250,
+                "routeserver": true
+              },
+              "ipv6": {
+                "address": "2001:db8::c122:cbd5",
+                "as_macro": "AS4200000022",
+                "mac_addresses": [
+                  "02:00:00:00:00:1f"
+                ],
+                "max_prefix": 250,
+                "routeserver": true
+              },
+              "vlan_id": 1
+            }
+          ]
+        }
+      ],
+      "member_since": "2020-02-01T00:00:00Z",
+      "member_type": "peering",
+      "name": "Member 023",
+      "peering_policy": "open",
+      "url": "https://example.net/link-022"
+    }
+  ],
+  "timestamp": "2026-12-10T12:25:39Z",
+  "version": "1.0"
+}

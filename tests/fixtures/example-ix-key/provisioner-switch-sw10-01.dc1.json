@@ -1,0 +1,9 @@
+{
+  "switch": {
+    "active": true,
+    "hostname": "sw10-01.dc1.ixp.example.net",
+    "id": 1,
+    "name": "sw10-01.dc1",
+    "snmpcommunity": "REDACTED"
+  }
+}

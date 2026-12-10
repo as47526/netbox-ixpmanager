@@ -1,0 +1,205 @@
+[
+  {
+    "address": "2001:db8::1:3",
+    "arpa": "3.0.0.0.1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.b.d.0.1.0.0.2.ip6.arpa.",
+    "aton": "20010DB8000000000000000000010003",
+    "enabled": true,
+    "hostname": "member-020-2.ixp.example.net"
+  },
+  {
+    "address": "2001:db8::1:4",
+    "arpa": "4.0.0.0.1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.b.d.0.1.0.0.2.ip6.arpa.",
+    "aton": "20010DB8000000000000000000010004",
+    "enabled": true,
+    "hostname": "member-019.ixp.example.net"
+  },
+  {
+    "address": "2001:db8::1:5",
+    "arpa": "5.0.0.0.1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.b.d.0.1.0.0.2.ip6.arpa.",
+    "aton": "20010DB8000000000000000000010005",
+    "enabled": true,
+    "hostname": "member-017.ixp.example.net"
+  },
+  {
+    "address": "2001:db8::1:6",
+    "arpa": "6.0.0.0.1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.b.d.0.1.0.0.2.ip6.arpa.",
+    "aton": "20010DB8000000000000000000010006",
+    "enabled": true,
+    "hostname": "member-018.ixp.example.net"
+  },
+  {
+    "address": "2001:db8::1:7",
+    "arpa": "7.0.0.0.1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.b.d.0.1.0.0.2.ip6.arpa.",
+    "aton": "20010DB8000000000000000000010007",
+    "enabled": true,
+    "hostname": "member-016.ixp.example.net"
+  },
+  {
+    "address": "2001:db8::1:8",
+    "arpa": "8.0.0.0.1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.b.d.0.1.0.0.2.ip6.arpa.",
+    "aton": "20010DB8000000000000000000010008",
+    "enabled": true,
+    "hostname": "member-014.ixp.example.net"
+  },
+  {
+    "address": "2001:db8::c122:cbc1",
+    "arpa": "1.c.b.c.2.2.1.c.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.b.d.0.1.0.0.2.ip6.arpa.",
+    "aton": "20010DB80000000000000000C122CBC1",
+    "enabled": true,
+    "hostname": "member-021-4.ixp.example.net"
+  },
+  {
+    "address": "2001:db8::c122:cbc2",
+    "arpa": "2.c.b.c.2.2.1.c.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.b.d.0.1.0.0.2.ip6.arpa.",
+    "aton": "20010DB80000000000000000C122CBC2",
+    "enabled": true,
+    "hostname": "member-021-5.ixp.example.net"
+  },
+  {
+    "address": "2001:db8::c122:cbc3",
+    "arpa": "3.c.b.c.2.2.1.c.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.b.d.0.1.0.0.2.ip6.arpa.",
+    "aton": "20010DB80000000000000000C122CBC3",
+    "enabled": true,
+    "hostname": "member-021-6.ixp.example.net"
+  },
+  {
+    "address": "2001:db8::c122:cbc4",
+    "arpa": "4.c.b.c.2.2.1.c.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.b.d.0.1.0.0.2.ip6.arpa.",
+    "aton": "20010DB80000000000000000C122CBC4",
+    "enabled": true,
+    "hostname": "member-022-5.ixp.example.net"
+  },
+  {
+    "address": "2001:db8::c122:cbc5",
+    "arpa": "5.c.b.c.2.2.1.c.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.b.d.0.1.0.0.2.ip6.arpa.",
+    "aton": "20010DB80000000000000000C122CBC5",
+    "enabled": true,
+    "hostname": "member-022-6.ixp.example.net"
+  },
+  {
+    "address": "2001:db8::c122:cbc6",
+    "arpa": "6.c.b.c.2.2.1.c.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.b.d.0.1.0.0.2.ip6.arpa.",
+    "aton": "20010DB80000000000000000C122CBC6",
+    "enabled": true,
+    "hostname": "member-006-3.ixp.example.net"
+  },
+  {
+    "address": "2001:db8::c122:cbc7",
+    "arpa": "7.c.b.c.2.2.1.c.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.b.d.0.1.0.0.2.ip6.arpa.",
+    "aton": "20010DB80000000000000000C122CBC7",
+    "enabled": true,
+    "hostname": "member-005-2.ixp.example.net"
+  },
+  {
+    "address": "2001:db8::c122:cbc8",
+    "arpa": "8.c.b.c.2.2.1.c.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.b.d.0.1.0.0.2.ip6.arpa.",
+    "aton": "20010DB80000000000000000C122CBC8",
+    "enabled": true,
+    "hostname": "member-022-7.ixp.example.net"
+  },
+  {
+    "address": "2001:db8::c122:cbcc",
+    "arpa": "c.c.b.c.2.2.1.c.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.b.d.0.1.0.0.2.ip6.arpa.",
+    "aton": "20010DB80000000000000000C122CBCC",
+    "enabled": true,
+    "hostname": "member-013-2.ixp.example.net"
+  },
+  {
+    "address": "2001:db8::c122:cbcd",
+    "arpa": "d.c.b.c.2.2.1.c.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.b.d.0.1.0.0.2.ip6.arpa.",
+    "aton": "20010DB80000000000000000C122CBCD",
+    "enabled": true,
+    "hostname": "member-001-2.ixp.example.net"
+  },
+  {
+    "address": "2001:db8::c122:cbcf",
+    "arpa": "f.c.b.c.2.2.1.c.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.b.d.0.1.0.0.2.ip6.arpa.",
+    "aton": "20010DB80000000000000000C122CBCF",
+    "enabled": true,
+    "hostname": "member-015-2.ixp.example.net"
+  },
+  {
+    "address": "2001:db8::c122:cbd1",
+    "arpa": "1.d.b.c.2.2.1.c.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.b.d.0.1.0.0.2.ip6.arpa.",
+    "aton": "20010DB80000000000000000C122CBD1",
+    "enabled": true,
+    "hostname": "member-003-2.ixp.example.net"
+  },
+  {
+    "address": "2001:db8::c122:cbd2",
+    "arpa": "2.d.b.c.2.2.1.c.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.b.d.0.1.0.0.2.ip6.arpa.",
+    "aton": "20010DB80000000000000000C122CBD2",
+    "enabled": true,
+    "hostname": "member-006-4.ixp.example.net"
+  },
+  {
+    "address": "2001:db8::c122:cbd3",
+    "arpa": "3.d.b.c.2.2.1.c.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.b.d.0.1.0.0.2.ip6.arpa.",
+    "aton": "20010DB80000000000000000C122CBD3",
+    "enabled": true,
+    "hostname": "member-011-2.ixp.example.net"
+  },
+  {
+    "address": "2001:db8::c122:cbd4",
+    "arpa": "4.d.b.c.2.2.1.c.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.b.d.0.1.0.0.2.ip6.arpa.",
+    "aton": "20010DB80000000000000000C122CBD4",
+    "enabled": true,
+    "hostname": "member-009-2.ixp.example.net"
+  },
+  {
+    "address": "2001:db8::c122:cbd5",
+    "arpa": "5.d.b.c.2.2.1.c.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.b.d.0.1.0.0.2.ip6.arpa.",
+    "aton": "20010DB80000000000000000C122CBD5",
+    "enabled": true,
+    "hostname": "member-023-2.ixp.example.net"
+  },
+  {
+    "address": "2001:db8::c122:cbd6",
+    "arpa": "6.d.b.c.2.2.1.c.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.b.d.0.1.0.0.2.ip6.arpa.",
+    "aton": "20010DB80000000000000000C122CBD6",
+    "enabled": true,
+    "hostname": "member-010-2.ixp.example.net"
+  },
+  {
+    "address": "2001:db8::c122:cbd7",
+    "arpa": "7.d.b.c.2.2.1.c.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.b.d.0.1.0.0.2.ip6.arpa.",
+    "aton": "20010DB80000000000000000C122CBD7",
+    "enabled": true,
+    "hostname": "member-004-2.ixp.example.net"
+  },
+  {
+    "address": "2001:db8::c122:cbd9",
+    "arpa": "9.d.b.c.2.2.1.c.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.b.d.0.1.0.0.2.ip6.arpa.",
+    "aton": "20010DB80000000000000000C122CBD9",
+    "enabled": true,
+    "hostname": "member-007.ixp.example.net"
+  },
+  {
+    "address": "2001:db8::c122:cbdb",
+    "arpa": "b.d.b.c.2.2.1.c.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.b.d.0.1.0.0.2.ip6.arpa.",
+    "aton": "20010DB80000000000000000C122CBDB",
+    "enabled": true,
+    "hostname": "member-002-2.ixp.example.net"
+  },
+  {
+    "address": "2001:db8::c122:cbde",
+    "arpa": "e.d.b.c.2.2.1.c.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.b.d.0.1.0.0.2.ip6.arpa.",
+    "aton": "20010DB80000000000000000C122CBDE",
+    "enabled": true,
+    "hostname": "member-008-2.ixp.example.net"
+  },
+  {
+    "address": "2001:db8::c122:cbdf",
+    "arpa": "f.d.b.c.2.2.1.c.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.b.d.0.1.0.0.2.ip6.arpa.",
+    "aton": "20010DB80000000000000000C122CBDF",
+    "enabled": true,
+    "hostname": "member-012-2.ixp.example.net"
+  },
+  {
+    "address": "2001:db8::c122:cbfe",
+    "arpa": "e.f.b.c.2.2.1.c.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.8.b.d.0.1.0.0.2.ip6.arpa.",
+    "aton": "20010DB80000000000000000C122CBFE",
+    "enabled": true,
+    "hostname": "member-022-8.ixp.example.net"
+  }
+]

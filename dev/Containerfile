@@ -1,0 +1,6 @@
+# Development NetBox image (dev/up.sh): the NetBox image plus the plugins the drift checks compare against when they
+# are installed, in tested versions: netbox-dns (reverse DNS) and netbox-routing (BGP sessions).
+ARG NETBOX_IMAGE=docker.io/netboxcommunity/netbox:v4.7.7
+FROM ${NETBOX_IMAGE}
+RUN /usr/local/bin/uv pip install --no-cache --python /opt/netbox/venv/bin/python \
+      netbox-plugin-dns==1.7.4 netbox-routing==0.5.1

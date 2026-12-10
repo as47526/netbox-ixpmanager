@@ -1,0 +1,9 @@
+{
+  "switch": {
+    "active": true,
+    "hostname": "sw100-01.dc4",
+    "id": 12,
+    "model": "QFX5200-32C",
+    "name": "sw100-01.dc4"
+  }
+}

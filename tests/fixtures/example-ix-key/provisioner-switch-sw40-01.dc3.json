@@ -1,0 +1,9 @@
+{
+  "switch": {
+    "active": true,
+    "hostname": "sw40-01.dc3.ixp.example.net",
+    "id": 7,
+    "model": "QFX5100-32Q-AFI",
+    "name": "sw40-01.dc3"
+  }
+}

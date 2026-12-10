@@ -1,0 +1,58 @@
+{
+  "version": "1.0",
+  "timestamp": "2026-12-10T12:00:00Z",
+  "ixp_list": [
+    {
+      "ixp_id": 1,
+      "shortname": "TEST-IX",
+      "name": "Test Internet Exchange",
+      "ixf_id": 999,
+      "peeringdb_id": 9999,
+      "country": "DE",
+      "support_email": "noc@test-ix.invalid",
+      "vlan": [
+        {"id": 1, "name": "Peering LAN", "ipv4": {"prefix": "100.64.0.0", "mask_length": 26}, "ipv6": {"prefix": "fd00:15b:1::", "mask_length": 64}}
+      ],
+      "switch": [
+        {"id": 10, "name": "CORE100-01-TST01", "colo": "Example Colo 1", "city": "Frankfurt", "country": "DE", "pdb_facility_id": 58, "manufacturer": "Juniper", "model": "QFX5200-32C-AFI", "software": "23.4R2"},
+        {"id": 11, "name": "CORE100-01-TST02", "colo": "Example Colo 2", "city": "Frankfurt", "country": "DE", "manufacturer": "Juniper", "model": "QFX5100-24P"}
+      ]
+    }
+  ],
+  "member_list": [
+    {
+      "asnum": 65001,
+      "name": "Beispiel Netz GmbH",
+      "member_type": "peering",
+      "peering_policy": "open",
+      "member_since": "2024-03-01T00:00:00Z",
+      "url": "https://example-net.invalid/",
+      "contact_email": ["peering@example-net.invalid"],
+      "contact_phone": ["+49 30 1234567"],
+      "ixp_manager": {"in_manrs": true, "is_reseller": false, "tags": {"customer-tag": "Tier 2"}},
+      "connection_list": [
+        {
+          "ixp_id": 1,
+          "state": "active",
+          "if_list": [{"switch_id": 10, "if_speed": 10000}, {"switch_id": 10, "if_speed": 10000}],
+          "vlan_list": [
+            {"vlan_id": 1,
+             "ipv4": {"address": "100.64.0.10", "routeserver": true, "max_prefix": 100, "as_macro": "AS-EXAMPLE", "mac_addresses": ["00:1B:21:AA:BB:CC", "001b.21aa.bbcd"]},
+             "ipv6": {"address": "fd00:15b:1::10", "routeserver": true, "max_prefix": 50, "as_macro": "AS-EXAMPLE"}}
+          ]
+        }
+      ]
+    },
+    {
+      "asnum": "65002",
+      "name": "Zweites Beispiel AG",
+      "member_type": "peering",
+      "peering_policy": "selective",
+      "contact_email": ["noc@second.invalid"],
+      "connection_list": [
+        {"ixp_id": 1, "state": "active", "if_list": [{"switch_id": 11, "if_speed": 100000}],
+         "vlan_list": [{"vlan_id": 1, "ipv4": {"address": "100.64.0.11", "routeserver": 0}}]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "switch": {
+    "active": true,
+    "hostname": "v-sw01.dc3.ixp.example.net",
+    "id": 8,
+    "model": "vSwitch",
+    "name": "v-sw01.dc3"
+  }
+}

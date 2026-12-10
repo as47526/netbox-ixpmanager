@@ -1,0 +1,52 @@
+{
+  "ports": {
+    "47": {
+      "id": 47,
+      "name": "sw10-01.dc3.port26",
+      "pi_id": null,
+      "porttype": 1,
+      "spname-sptype": "sw10-01.dc3.port26 (Peering)",
+      "type": "Peering"
+    },
+    "48": {
+      "id": 48,
+      "name": "sw10-01.dc3.port27",
+      "pi_id": null,
+      "porttype": 1,
+      "spname-sptype": "sw10-01.dc3.port27 (Peering)",
+      "type": "Peering"
+    },
+    "49": {
+      "id": 49,
+      "name": "sw10-01.dc3.port21",
+      "pi_id": null,
+      "porttype": 1,
+      "spname-sptype": "sw10-01.dc3.port21 (Peering)",
+      "type": "Peering"
+    },
+    "50": {
+      "id": 50,
+      "name": "sw10-01.dc3.port32",
+      "pi_id": null,
+      "porttype": 1,
+      "spname-sptype": "sw10-01.dc3.port32 (Peering)",
+      "type": "Peering"
+    },
+    "73": {
+      "id": 73,
+      "name": "sw10-01.dc3.service-port1",
+      "pi_id": null,
+      "porttype": 1,
+      "spname-sptype": "sw10-01.dc3.service-port1 (Peering)",
+      "type": "Peering"
+    },
+    "74": {
+      "id": 74,
+      "name": "sw10-01.dc3.service-port2",
+      "pi_id": 15,
+      "porttype": 1,
+      "spname-sptype": "sw10-01.dc3.service-port2 (Peering)",
+      "type": "Peering"
+    }
+  }
+}

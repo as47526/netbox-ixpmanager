@@ -1,0 +1,44 @@
+{
+  "ports": {
+    "105": {
+      "id": 105,
+      "name": "sw100-01.dc3.port1",
+      "pi_id": 23,
+      "porttype": 1,
+      "spname-sptype": "sw100-01.dc3.port1 (Peering)",
+      "type": "Peering"
+    },
+    "106": {
+      "id": 106,
+      "name": "sw100-01.dc3.port2",
+      "pi_id": null,
+      "porttype": 1,
+      "spname-sptype": "sw100-01.dc3.port2 (Peering)",
+      "type": "Peering"
+    },
+    "107": {
+      "id": 107,
+      "name": "sw100-01.dc3.port3",
+      "pi_id": 6,
+      "porttype": 1,
+      "spname-sptype": "sw100-01.dc3.port3 (Peering)",
+      "type": "Peering"
+    },
+    "108": {
+      "id": 108,
+      "name": "sw100-01.dc3.port4",
+      "pi_id": null,
+      "porttype": 1,
+      "spname-sptype": "sw100-01.dc3.port4 (Peering)",
+      "type": "Peering"
+    },
+    "109": {
+      "id": 109,
+      "name": "sw100-01.dc3.port5",
+      "pi_id": null,
+      "porttype": 1,
+      "spname-sptype": "sw100-01.dc3.port5 (Peering)",
+      "type": "Peering"
+    }
+  }
+}

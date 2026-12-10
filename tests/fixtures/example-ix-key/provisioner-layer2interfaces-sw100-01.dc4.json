@@ -1,0 +1,57 @@
+{
+  "layer2interfaces": [
+    {
+      "autoneg": true,
+      "description": "Member 021",
+      "dot1q": false,
+      "lagframing": false,
+      "name": null,
+      "rate_limit": null,
+      "shutdown": false,
+      "speed": 10000,
+      "status": "connected",
+      "type": "edge",
+      "virtualinterfaceid": 8,
+      "vlans": [
+        {
+          "ipaddresses": {
+            "ipv4": "198.18.0.2",
+            "ipv6": "2001:db8::c122:cbc2"
+          },
+          "macaddresses": [
+            "02:00:00:00:00:16",
+            "02:00:00:00:00:17"
+          ],
+          "number": 600,
+          "vlaninterfaceid": 7
+        }
+      ]
+    },
+    {
+      "autoneg": true,
+      "description": "Member 022",
+      "dot1q": false,
+      "lagframing": false,
+      "name": null,
+      "rate_limit": null,
+      "shutdown": false,
+      "speed": 10000,
+      "status": "connected",
+      "type": "edge",
+      "virtualinterfaceid": 41,
+      "vlans": [
+        {
+          "ipaddresses": {
+            "ipv4": "198.18.0.62",
+            "ipv6": "2001:db8::c122:cbfe"
+          },
+          "macaddresses": [
+            "02:00:00:00:00:1c"
+          ],
+          "number": 600,
+          "vlaninterfaceid": 38
+        }
+      ]
+    }
+  ]
+}

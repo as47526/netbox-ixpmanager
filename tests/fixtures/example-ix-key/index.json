@@ -1,0 +1,649 @@
+{
+  "base_url": "https://ixpm.example.net/",
+  "with_key": true,
+  "switches": [
+    "sw10-01.dc2",
+    "sw10-01.dc1",
+    "sw10-01.dc3",
+    "sw100-01.dc2",
+    "sw100-01.dc1",
+    "sw100-01.dc4",
+    "sw100-01.dc3",
+    "sw40-01.dc3",
+    "v-sw01.dc1",
+    "v-sw01.dc4",
+    "v-sw01.dc3"
+  ],
+  "endpoints": [
+    {
+      "name": "test.txt",
+      "path": "api/v4/test",
+      "status": 200,
+      "bytes": 51,
+      "note": ""
+    },
+    {
+      "name": "ixf-1.0.json",
+      "path": "api/v4/member-export/ixf/1.0",
+      "status": 200,
+      "bytes": 62543,
+      "note": ""
+    },
+    {
+      "name": "provisioner-switch-list.json",
+      "path": "admin/api/v4/provisioner/switch/list.json",
+      "status": 200,
+      "bytes": 2068,
+      "note": ""
+    },
+    {
+      "name": "provisioner-switch-sw10-01.dc2.json",
+      "path": "admin/api/v4/provisioner/switch/switch-name/sw10-01.dc2.json",
+      "status": 200,
+      "bytes": 194,
+      "note": ""
+    },
+    {
+      "name": "provisioner-layer2interfaces-sw10-01.dc2.json",
+      "path": "admin/api/v4/provisioner/layer2interfaces/switch-name/sw10-01.dc2.json",
+      "status": 200,
+      "bytes": 31,
+      "note": ""
+    },
+    {
+      "name": "provisioner-vlans-sw10-01.dc2.json",
+      "path": "admin/api/v4/provisioner/vlans/switch-name/sw10-01.dc2.json",
+      "status": 200,
+      "bytes": 367,
+      "note": ""
+    },
+    {
+      "name": "provisioner-layer3interfaces-sw10-01.dc2.json",
+      "path": "admin/api/v4/provisioner/layer3interfaces/switch-name/sw10-01.dc2.json",
+      "status": 200,
+      "bytes": 31,
+      "note": ""
+    },
+    {
+      "name": "provisioner-switch-sw10-01.dc1.json",
+      "path": "admin/api/v4/provisioner/switch/switch-name/sw10-01.dc1.json",
+      "status": 200,
+      "bytes": 202,
+      "note": ""
+    },
+    {
+      "name": "provisioner-layer2interfaces-sw10-01.dc1.json",
+      "path": "admin/api/v4/provisioner/layer2interfaces/switch-name/sw10-01.dc1.json",
+      "status": 200,
+      "bytes": 9989,
+      "note": ""
+    },
+    {
+      "name": "provisioner-vlans-sw10-01.dc1.json",
+      "path": "admin/api/v4/provisioner/vlans/switch-name/sw10-01.dc1.json",
+      "status": 200,
+      "bytes": 367,
+      "note": ""
+    },
+    {
+      "name": "provisioner-layer3interfaces-sw10-01.dc1.json",
+      "path": "admin/api/v4/provisioner/layer3interfaces/switch-name/sw10-01.dc1.json",
+      "status": 200,
+      "bytes": 31,
+      "note": ""
+    },
+    {
+      "name": "provisioner-switch-sw10-01.dc3.json",
+      "path": "admin/api/v4/provisioner/switch/switch-name/sw10-01.dc3.json",
+      "status": 200,
+      "bytes": 398,
+      "note": ""
+    },
+    {
+      "name": "provisioner-layer2interfaces-sw10-01.dc3.json",
+      "path": "admin/api/v4/provisioner/layer2interfaces/switch-name/sw10-01.dc3.json",
+      "status": 200,
+      "bytes": 838,
+      "note": ""
+    },
+    {
+      "name": "provisioner-vlans-sw10-01.dc3.json",
+      "path": "admin/api/v4/provisioner/vlans/switch-name/sw10-01.dc3.json",
+      "status": 200,
+      "bytes": 367,
+      "note": ""
+    },
+    {
+      "name": "provisioner-layer3interfaces-sw10-01.dc3.json",
+      "path": "admin/api/v4/provisioner/layer3interfaces/switch-name/sw10-01.dc3.json",
+      "status": 200,
+      "bytes": 31,
+      "note": ""
+    },
+    {
+      "name": "provisioner-switch-sw100-01.dc2.json",
+      "path": "admin/api/v4/provisioner/switch/switch-name/sw100-01.dc2.json",
+      "status": 200,
+      "bytes": 194,
+      "note": ""
+    },
+    {
+      "name": "provisioner-layer2interfaces-sw100-01.dc2.json",
+      "path": "admin/api/v4/provisioner/layer2interfaces/switch-name/sw100-01.dc2.json",
+      "status": 200,
+      "bytes": 31,
+      "note": ""
+    },
+    {
+      "name": "provisioner-vlans-sw100-01.dc2.json",
+      "path": "admin/api/v4/provisioner/vlans/switch-name/sw100-01.dc2.json",
+      "status": 200,
+      "bytes": 367,
+      "note": ""
+    },
+    {
+      "name": "provisioner-layer3interfaces-sw100-01.dc2.json",
+      "path": "admin/api/v4/provisioner/layer3interfaces/switch-name/sw100-01.dc2.json",
+      "status": 200,
+      "bytes": 31,
+      "note": ""
+    },
+    {
+      "name": "provisioner-switch-sw100-01.dc1.json",
+      "path": "admin/api/v4/provisioner/switch/switch-name/sw100-01.dc1.json",
+      "status": 200,
+      "bytes": 240,
+      "note": ""
+    },
+    {
+      "name": "provisioner-layer2interfaces-sw100-01.dc1.json",
+      "path": "admin/api/v4/provisioner/layer2interfaces/switch-name/sw100-01.dc1.json",
+      "status": 200,
+      "bytes": 7218,
+      "note": ""
+    },
+    {
+      "name": "provisioner-vlans-sw100-01.dc1.json",
+      "path": "admin/api/v4/provisioner/vlans/switch-name/sw100-01.dc1.json",
+      "status": 200,
+      "bytes": 367,
+      "note": ""
+    },
+    {
+      "name": "provisioner-layer3interfaces-sw100-01.dc1.json",
+      "path": "admin/api/v4/provisioner/layer3interfaces/switch-name/sw100-01.dc1.json",
+      "status": 200,
+      "bytes": 31,
+      "note": ""
+    },
+    {
+      "name": "provisioner-switch-sw100-01.dc4.json",
+      "path": "admin/api/v4/provisioner/switch/switch-name/sw100-01.dc4.json",
+      "status": 200,
+      "bytes": 187,
+      "note": ""
+    },
+    {
+      "name": "provisioner-layer2interfaces-sw100-01.dc4.json",
+      "path": "admin/api/v4/provisioner/layer2interfaces/switch-name/sw100-01.dc4.json",
+      "status": 200,
+      "bytes": 1687,
+      "note": ""
+    },
+    {
+      "name": "provisioner-vlans-sw100-01.dc4.json",
+      "path": "admin/api/v4/provisioner/vlans/switch-name/sw100-01.dc4.json",
+      "status": 200,
+      "bytes": 367,
+      "note": ""
+    },
+    {
+      "name": "provisioner-layer3interfaces-sw100-01.dc4.json",
+      "path": "admin/api/v4/provisioner/layer3interfaces/switch-name/sw100-01.dc4.json",
+      "status": 200,
+      "bytes": 31,
+      "note": ""
+    },
+    {
+      "name": "provisioner-switch-sw100-01.dc3.json",
+      "path": "admin/api/v4/provisioner/switch/switch-name/sw100-01.dc3.json",
+      "status": 200,
+      "bytes": 200,
+      "note": ""
+    },
+    {
+      "name": "provisioner-layer2interfaces-sw100-01.dc3.json",
+      "path": "admin/api/v4/provisioner/layer2interfaces/switch-name/sw100-01.dc3.json",
+      "status": 200,
+      "bytes": 1686,
+      "note": ""
+    },
+    {
+      "name": "provisioner-vlans-sw100-01.dc3.json",
+      "path": "admin/api/v4/provisioner/vlans/switch-name/sw100-01.dc3.json",
+      "status": 200,
+      "bytes": 367,
+      "note": ""
+    },
+    {
+      "name": "provisioner-layer3interfaces-sw100-01.dc3.json",
+      "path": "admin/api/v4/provisioner/layer3interfaces/switch-name/sw100-01.dc3.json",
+      "status": 200,
+      "bytes": 31,
+      "note": ""
+    },
+    {
+      "name": "provisioner-switch-sw40-01.dc3.json",
+      "path": "admin/api/v4/provisioner/switch/switch-name/sw40-01.dc3.json",
+      "status": 200,
+      "bytes": 198,
+      "note": ""
+    },
+    {
+      "name": "provisioner-layer2interfaces-sw40-01.dc3.json",
+      "path": "admin/api/v4/provisioner/layer2interfaces/switch-name/sw40-01.dc3.json",
+      "status": 200,
+      "bytes": 31,
+      "note": ""
+    },
+    {
+      "name": "provisioner-vlans-sw40-01.dc3.json",
+      "path": "admin/api/v4/provisioner/vlans/switch-name/sw40-01.dc3.json",
+      "status": 200,
+      "bytes": 367,
+      "note": ""
+    },
+    {
+      "name": "provisioner-layer3interfaces-sw40-01.dc3.json",
+      "path": "admin/api/v4/provisioner/layer3interfaces/switch-name/sw40-01.dc3.json",
+      "status": 200,
+      "bytes": 31,
+      "note": ""
+    },
+    {
+      "name": "provisioner-switch-v-sw01.dc1.json",
+      "path": "admin/api/v4/provisioner/switch/switch-name/v-sw01.dc1.json",
+      "status": 200,
+      "bytes": 149,
+      "note": ""
+    },
+    {
+      "name": "provisioner-layer2interfaces-v-sw01.dc1.json",
+      "path": "admin/api/v4/provisioner/layer2interfaces/switch-name/v-sw01.dc1.json",
+      "status": 200,
+      "bytes": 31,
+      "note": ""
+    },
+    {
+      "name": "provisioner-vlans-v-sw01.dc1.json",
+      "path": "admin/api/v4/provisioner/vlans/switch-name/v-sw01.dc1.json",
+      "status": 200,
+      "bytes": 367,
+      "note": ""
+    },
+    {
+      "name": "provisioner-layer3interfaces-v-sw01.dc1.json",
+      "path": "admin/api/v4/provisioner/layer3interfaces/switch-name/v-sw01.dc1.json",
+      "status": 200,
+      "bytes": 31,
+      "note": ""
+    },
+    {
+      "name": "provisioner-switch-v-sw01.dc4.json",
+      "path": "admin/api/v4/provisioner/switch/switch-name/v-sw01.dc4.json",
+      "status": 200,
+      "bytes": 151,
+      "note": ""
+    },
+    {
+      "name": "provisioner-layer2interfaces-v-sw01.dc4.json",
+      "path": "admin/api/v4/provisioner/layer2interfaces/switch-name/v-sw01.dc4.json",
+      "status": 200,
+      "bytes": 1723,
+      "note": ""
+    },
+    {
+      "name": "provisioner-vlans-v-sw01.dc4.json",
+      "path": "admin/api/v4/provisioner/vlans/switch-name/v-sw01.dc4.json",
+      "status": 200,
+      "bytes": 367,
+      "note": ""
+    },
+    {
+      "name": "provisioner-layer3interfaces-v-sw01.dc4.json",
+      "path": "admin/api/v4/provisioner/layer3interfaces/switch-name/v-sw01.dc4.json",
+      "status": 200,
+      "bytes": 31,
+      "note": ""
+    },
+    {
+      "name": "provisioner-switch-v-sw01.dc3.json",
+      "path": "admin/api/v4/provisioner/switch/switch-name/v-sw01.dc3.json",
+      "status": 200,
+      "bytes": 188,
+      "note": ""
+    },
+    {
+      "name": "provisioner-layer2interfaces-v-sw01.dc3.json",
+      "path": "admin/api/v4/provisioner/layer2interfaces/switch-name/v-sw01.dc3.json",
+      "status": 200,
+      "bytes": 31,
+      "note": ""
+    },
+    {
+      "name": "provisioner-vlans-v-sw01.dc3.json",
+      "path": "admin/api/v4/provisioner/vlans/switch-name/v-sw01.dc3.json",
+      "status": 200,
+      "bytes": 367,
+      "note": ""
+    },
+    {
+      "name": "provisioner-layer3interfaces-v-sw01.dc3.json",
+      "path": "admin/api/v4/provisioner/layer3interfaces/switch-name/v-sw01.dc3.json",
+      "status": 200,
+      "bytes": 31,
+      "note": ""
+    },
+    {
+      "name": "switch-ports-sw10-01.dc2.json",
+      "path": "admin/api/v4/switch/3/ports",
+      "status": 200,
+      "bytes": 865,
+      "note": ""
+    },
+    {
+      "name": "switch-ports-sw10-01.dc1.json",
+      "path": "admin/api/v4/switch/1/ports",
+      "status": 200,
+      "bytes": 2488,
+      "note": ""
+    },
+    {
+      "name": "switch-port-customer-1.json",
+      "path": "admin/api/v4/switch-port/1/customer",
+      "status": 200,
+      "bytes": 59,
+      "note": ""
+    },
+    {
+      "name": "switch-port-customer-3.json",
+      "path": "admin/api/v4/switch-port/3/customer",
+      "status": 200,
+      "bytes": 46,
+      "note": ""
+    },
+    {
+      "name": "switch-port-customer-4.json",
+      "path": "admin/api/v4/switch-port/4/customer",
+      "status": 200,
+      "bytes": 50,
+      "note": ""
+    },
+    {
+      "name": "switch-port-customer-6.json",
+      "path": "admin/api/v4/switch-port/6/customer",
+      "status": 200,
+      "bytes": 57,
+      "note": ""
+    },
+    {
+      "name": "switch-port-customer-7.json",
+      "path": "admin/api/v4/switch-port/7/customer",
+      "status": 200,
+      "bytes": 53,
+      "note": ""
+    },
+    {
+      "name": "switch-port-customer-10.json",
+      "path": "admin/api/v4/switch-port/10/customer",
+      "status": 200,
+      "bytes": 46,
+      "note": ""
+    },
+    {
+      "name": "switch-port-customer-11.json",
+      "path": "admin/api/v4/switch-port/11/customer",
+      "status": 200,
+      "bytes": 45,
+      "note": ""
+    },
+    {
+      "name": "switch-port-customer-12.json",
+      "path": "admin/api/v4/switch-port/12/customer",
+      "status": 200,
+      "bytes": 52,
+      "note": ""
+    },
+    {
+      "name": "switch-port-customer-13.json",
+      "path": "admin/api/v4/switch-port/13/customer",
+      "status": 200,
+      "bytes": 51,
+      "note": ""
+    },
+    {
+      "name": "switch-port-customer-14.json",
+      "path": "admin/api/v4/switch-port/14/customer",
+      "status": 200,
+      "bytes": 52,
+      "note": ""
+    },
+    {
+      "name": "switch-port-customer-15.json",
+      "path": "admin/api/v4/switch-port/15/customer",
+      "status": 200,
+      "bytes": 64,
+      "note": ""
+    },
+    {
+      "name": "switch-port-customer-16.json",
+      "path": "admin/api/v4/switch-port/16/customer",
+      "status": 200,
+      "bytes": 60,
+      "note": ""
+    },
+    {
+      "name": "switch-port-customer-19.json",
+      "path": "admin/api/v4/switch-port/19/customer",
+      "status": 200,
+      "bytes": 50,
+      "note": ""
+    },
+    {
+      "name": "switch-ports-sw10-01.dc3.json",
+      "path": "admin/api/v4/switch/4/ports",
+      "status": 200,
+      "bytes": 931,
+      "note": ""
+    },
+    {
+      "name": "switch-port-customer-74.json",
+      "path": "admin/api/v4/switch-port/74/customer",
+      "status": 200,
+      "bytes": 57,
+      "note": ""
+    },
+    {
+      "name": "switch-ports-sw100-01.dc2.json",
+      "path": "admin/api/v4/switch/5/ports",
+      "status": 200,
+      "bytes": 1463,
+      "note": ""
+    },
+    {
+      "name": "switch-ports-sw100-01.dc1.json",
+      "path": "admin/api/v4/switch/9/ports",
+      "status": 200,
+      "bytes": 3840,
+      "note": ""
+    },
+    {
+      "name": "switch-port-customer-95.json",
+      "path": "admin/api/v4/switch-port/95/customer",
+      "status": 200,
+      "bytes": 58,
+      "note": ""
+    },
+    {
+      "name": "switch-port-customer-96.json",
+      "path": "admin/api/v4/switch-port/96/customer",
+      "status": 200,
+      "bytes": 66,
+      "note": ""
+    },
+    {
+      "name": "switch-port-customer-97.json",
+      "path": "admin/api/v4/switch-port/97/customer",
+      "status": 200,
+      "bytes": 61,
+      "note": ""
+    },
+    {
+      "name": "switch-port-customer-99.json",
+      "path": "admin/api/v4/switch-port/99/customer",
+      "status": 200,
+      "bytes": 46,
+      "note": ""
+    },
+    {
+      "name": "switch-port-customer-120.json",
+      "path": "admin/api/v4/switch-port/120/customer",
+      "status": 200,
+      "bytes": 52,
+      "note": ""
+    },
+    {
+      "name": "switch-port-customer-121.json",
+      "path": "admin/api/v4/switch-port/121/customer",
+      "status": 200,
+      "bytes": 59,
+      "note": ""
+    },
+    {
+      "name": "switch-port-customer-122.json",
+      "path": "admin/api/v4/switch-port/122/customer",
+      "status": 200,
+      "bytes": 52,
+      "note": ""
+    },
+    {
+      "name": "switch-port-customer-123.json",
+      "path": "admin/api/v4/switch-port/123/customer",
+      "status": 200,
+      "bytes": 50,
+      "note": ""
+    },
+    {
+      "name": "switch-port-customer-124.json",
+      "path": "admin/api/v4/switch-port/124/customer",
+      "status": 200,
+      "bytes": 68,
+      "note": ""
+    },
+    {
+      "name": "switch-ports-sw100-01.dc4.json",
+      "path": "admin/api/v4/switch/12/ports",
+      "status": 200,
+      "bytes": 1558,
+      "note": ""
+    },
+    {
+      "name": "switch-port-customer-130.json",
+      "path": "admin/api/v4/switch-port/130/customer",
+      "status": 200,
+      "bytes": 59,
+      "note": ""
+    },
+    {
+      "name": "switch-port-customer-131.json",
+      "path": "admin/api/v4/switch-port/131/customer",
+      "status": 200,
+      "bytes": 57,
+      "note": ""
+    },
+    {
+      "name": "switch-ports-sw100-01.dc3.json",
+      "path": "admin/api/v4/switch/6/ports",
+      "status": 200,
+      "bytes": 761,
+      "note": ""
+    },
+    {
+      "name": "switch-port-customer-105.json",
+      "path": "admin/api/v4/switch-port/105/customer",
+      "status": 200,
+      "bytes": 59,
+      "note": ""
+    },
+    {
+      "name": "switch-port-customer-107.json",
+      "path": "admin/api/v4/switch-port/107/customer",
+      "status": 200,
+      "bytes": 59,
+      "note": ""
+    },
+    {
+      "name": "switch-ports-sw40-01.dc3.json",
+      "path": "admin/api/v4/switch/7/ports",
+      "status": 500,
+      "bytes": 0,
+      "note": "Internal Server Error"
+    },
+    {
+      "name": "switch-ports-v-sw01.dc1.json",
+      "path": "admin/api/v4/switch/13/ports",
+      "status": 500,
+      "bytes": 0,
+      "note": "Internal Server Error"
+    },
+    {
+      "name": "switch-ports-v-sw01.dc4.json",
+      "path": "admin/api/v4/switch/14/ports",
+      "status": 200,
+      "bytes": 313,
+      "note": ""
+    },
+    {
+      "name": "switch-port-customer-150.json",
+      "path": "admin/api/v4/switch-port/150/customer",
+      "status": 200,
+      "bytes": 57,
+      "note": ""
+    },
+    {
+      "name": "switch-port-customer-151.json",
+      "path": "admin/api/v4/switch-port/151/customer",
+      "status": 200,
+      "bytes": 52,
+      "note": ""
+    },
+    {
+      "name": "switch-ports-v-sw01.dc3.json",
+      "path": "admin/api/v4/switch/8/ports",
+      "status": 200,
+      "bytes": 2973,
+      "note": ""
+    },
+    {
+      "name": "dns-arpa-1-4.json",
+      "path": "admin/api/v4/dns/arpa/1/4",
+      "status": 200,
+      "bytes": 3955,
+      "note": ""
+    },
+    {
+      "name": "dns-arpa-1-6.json",
+      "path": "admin/api/v4/dns/arpa/1/6",
+      "status": 200,
+      "bytes": 7263,
+      "note": ""
+    },
+    {
+      "name": "users.json",
+      "path": "admin/api/v4/user/json",
+      "status": 200,
+      "bytes": 3786,
+      "note": ""
+    }
+  ]
+}

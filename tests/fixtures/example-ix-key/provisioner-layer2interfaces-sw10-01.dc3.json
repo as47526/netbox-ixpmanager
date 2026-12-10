@@ -1,0 +1,30 @@
+{
+  "layer2interfaces": [
+    {
+      "autoneg": true,
+      "description": "Member 022",
+      "dot1q": false,
+      "lagframing": false,
+      "name": null,
+      "rate_limit": null,
+      "shutdown": false,
+      "speed": 10000,
+      "status": "connected",
+      "type": "edge",
+      "virtualinterfaceid": 15,
+      "vlans": [
+        {
+          "ipaddresses": {
+            "ipv4": "198.18.0.4",
+            "ipv6": "2001:db8::c122:cbc4"
+          },
+          "macaddresses": [
+            "02:00:00:00:00:1a"
+          ],
+          "number": 600,
+          "vlaninterfaceid": 12
+        }
+      ]
+    }
+  ]
+}

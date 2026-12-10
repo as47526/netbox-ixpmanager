@@ -1,0 +1,76 @@
+{% extends 'generic/_base.html' %}
+{% load helpers %}
+{% load i18n %}
+
+{% block title %}
+  {% if mode == "accept" %}{% trans "Review suggestions" %}{% else %}{% trans "Create and map" %}{% endif %}:
+  {{ model|meta:"verbose_name_plural"|bettertitle }}
+{% endblock %}
+
+{% block content %}
+  <div class="row">
+    <div class="col">
+      <p class="text-muted">
+        {% blocktrans with count=selected %}{{ count }} objects selected.{% endblocktrans %}
+        {% if mode == "accept" %}
+          {% trans "Nothing is mapped until you apply. A single suggestion is preselected; where there are several, choose one or leave the mapping open." %}
+        {% else %}
+          {% trans "The plugin creates only the objects you leave ticked and maps them. Objects that already exist are offered as suggestions instead." %}
+        {% endif %}
+      </p>
+      {% if rows %}
+        <form method="post">
+          {% csrf_token %}
+          <input type="hidden" name="return_url" value="{{ return_url }}">
+          <div class="card">
+            <table class="table table-hover">
+              <thead>
+                <tr>
+                  <th>{{ model|meta:"verbose_name"|bettertitle }}</th>
+                  <th>{% trans "Mapping" %}</th>
+                  <th>{% if mode == "accept" %}{% trans "Map to" %}{% else %}{% trans "Create" %}{% endif %}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {% for row in rows %}
+                  <tr>
+                    <td><a href="{{ row.object.get_absolute_url }}">{{ row.object }}</a></td>
+                    <td>{{ row.field.label|capfirst }}</td>
+                    <td>
+                      {% if mode == "accept" %}
+                        <select class="form-select form-select-sm" name="{{ row.name }}">
+                          <option value="">{% trans "Leave open" %}</option>
+                          {% for s in row.suggestions %}
+                            <option value="{{ s.target.pk }}"{% if s.target.pk == row.preselect %} selected{% endif %}>{{ s.target }} ({{ s.reason }})</option>
+                          {% endfor %}
+                        </select>
+                      {% else %}
+                        <label class="form-check">
+                          <input class="form-check-input" type="checkbox" name="create" value="{{ row.value }}" checked>
+                          <span class="form-check-label">{{ row.plan.text }}</span>
+                        </label>
+                      {% endif %}
+                    </td>
+                  </tr>
+                {% endfor %}
+              </tbody>
+            </table>
+          </div>
+          <div class="text-end mt-3">
+            <a href="{{ return_url }}" class="btn btn-outline-secondary">{% trans "Cancel" %}</a>
+            <button type="submit" name="_apply" class="btn btn-primary">{% trans "Apply" %}</button>
+          </div>
+        </form>
+      {% else %}
+        <div class="alert alert-info">
+          {% if mode == "accept" %}
+            {% trans "No suggestions for the open mappings of the selected objects." %}
+          {% else %}
+            {% trans "Nothing to create: the instance options are off, you lack the permission, the objects exist already, or the mappings are set." %}
+          {% endif %}
+        </div>
+        <a href="{{ return_url }}" class="btn btn-outline-secondary">{% trans "Back" %}</a>
+      {% endif %}
+    </div>
+  </div>
+{% endblock %}

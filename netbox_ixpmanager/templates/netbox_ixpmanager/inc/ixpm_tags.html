@@ -1,0 +1,2 @@
+{% load helpers %}
+{% for tag, label in value.items %}<span class="badge text-bg-secondary me-1" title="{{ tag }}">{{ label }}</span>{% empty %}{{ ''|placeholder }}{% endfor %}

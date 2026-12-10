@@ -1,0 +1,63 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "netbox-ixpmanager"
+version = "0.2.0b1"
+description = "NetBox plugin: members, peering LANs and ports from IXP Manager, drift report against NetBox"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+authors = [{ name = "handily networks GmbH" }]
+keywords = ["netbox", "netbox-plugin", "ixp-manager", "internet-exchange", "peering"]
+# requests ships with NetBox; no other runtime dependency
+dependencies = ["requests>=2.31"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Framework :: Django",
+    "Intended Audience :: System Administrators",
+    "Intended Audience :: Telecommunications Industry",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: System :: Networking",
+]
+
+[project.urls]
+Homepage = "https://github.com/as47526/netbox-ixpmanager"
+Source = "https://github.com/as47526/netbox-ixpmanager"
+Issues = "https://github.com/as47526/netbox-ixpmanager/issues"
+Changelog = "https://github.com/as47526/netbox-ixpmanager/blob/main/CHANGELOG.md"
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+include = ["netbox_ixpmanager*"]
+# the Django tests need the fixtures of the repository (tests/fixtures): not in the wheel
+exclude = ["netbox_ixpmanager.tests*"]
+
+[tool.setuptools.package-data]
+netbox_ixpmanager = ["templates/**/*.html"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+extend-exclude = [".netbox"]
+
+[tool.ruff.lint]
+# pyflakes and syntax errors plus import order, bugbear and pyupgrade; long lines are left to review
+select = ["E4", "E7", "E9", "F", "W", "I", "B", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+# NetBox's GraphQL pattern: the types module re-exports the filters, the schema module the types
+"netbox_ixpmanager/graphql/*.py" = ["F403", "F405"]

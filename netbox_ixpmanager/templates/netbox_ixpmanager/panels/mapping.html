@@ -1,0 +1,29 @@
+{% extends "ui/panels/_base.html" %}
+{% load i18n %}
+{% block panel_content %}
+  <table class="table table-hover attr-table">
+    {% for row in rows %}
+      <tr>
+        <th scope="row">{{ row.label|capfirst }}</th>
+        <td>
+          {% if row.target %}
+            <a href="{{ row.target.get_absolute_url }}">{{ row.target }}</a>
+          {% elif ignored %}
+            <span class="text-muted">{% trans "Not mapped on purpose" %}</span>
+          {% else %}
+            <span class="badge text-bg-warning">{% trans "Open" %}</span>
+            {% for s in row.suggestions %}
+              <div class="small">{% trans "Suggestion" %}: <a href="{{ s.target.get_absolute_url }}">{{ s.target }}</a> <span class="text-muted">({{ s.reason }})</span></div>
+            {% endfor %}
+            {% if hint %}
+              <div class="small text-muted">{{ hint }}</div>
+            {% endif %}
+            {% if row.plan %}
+              <div class="small text-muted">{% trans "Could create" %}: {{ row.plan.text }}</div>
+            {% endif %}
+          {% endif %}
+        </td>
+      </tr>
+    {% endfor %}
+  </table>
+{% endblock panel_content %}

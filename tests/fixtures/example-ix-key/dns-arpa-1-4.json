@@ -1,0 +1,163 @@
+[
+  {
+    "address": "198.18.0.1",
+    "arpa": "1.0.18.198.in-addr.arpa.",
+    "aton": "3323068417",
+    "enabled": true,
+    "hostname": "member-021.ixp.example.net"
+  },
+  {
+    "address": "198.18.0.2",
+    "arpa": "2.0.18.198.in-addr.arpa.",
+    "aton": "3323068418",
+    "enabled": true,
+    "hostname": "member-021-2.ixp.example.net"
+  },
+  {
+    "address": "198.18.0.3",
+    "arpa": "3.0.18.198.in-addr.arpa.",
+    "aton": "3323068419",
+    "enabled": true,
+    "hostname": "member-021-3.ixp.example.net"
+  },
+  {
+    "address": "198.18.0.4",
+    "arpa": "4.0.18.198.in-addr.arpa.",
+    "aton": "3323068420",
+    "enabled": true,
+    "hostname": "member-022.ixp.example.net"
+  },
+  {
+    "address": "198.18.0.5",
+    "arpa": "5.0.18.198.in-addr.arpa.",
+    "aton": "3323068421",
+    "enabled": true,
+    "hostname": "member-022-2.ixp.example.net"
+  },
+  {
+    "address": "198.18.0.6",
+    "arpa": "6.0.18.198.in-addr.arpa.",
+    "aton": "3323068422",
+    "enabled": true,
+    "hostname": "member-006.ixp.example.net"
+  },
+  {
+    "address": "198.18.0.7",
+    "arpa": "7.0.18.198.in-addr.arpa.",
+    "aton": "3323068423",
+    "enabled": true,
+    "hostname": "member-005.ixp.example.net"
+  },
+  {
+    "address": "198.18.0.8",
+    "arpa": "8.0.18.198.in-addr.arpa.",
+    "aton": "3323068424",
+    "enabled": true,
+    "hostname": "member-022-3.ixp.example.net"
+  },
+  {
+    "address": "198.18.0.12",
+    "arpa": "12.0.18.198.in-addr.arpa.",
+    "aton": "3323068428",
+    "enabled": true,
+    "hostname": "member-013.ixp.example.net"
+  },
+  {
+    "address": "198.18.0.13",
+    "arpa": "13.0.18.198.in-addr.arpa.",
+    "aton": "3323068429",
+    "enabled": true,
+    "hostname": "member-001.ixp.example.net"
+  },
+  {
+    "address": "198.18.0.15",
+    "arpa": "15.0.18.198.in-addr.arpa.",
+    "aton": "3323068431",
+    "enabled": true,
+    "hostname": "member-015.ixp.example.net"
+  },
+  {
+    "address": "198.18.0.17",
+    "arpa": "17.0.18.198.in-addr.arpa.",
+    "aton": "3323068433",
+    "enabled": true,
+    "hostname": "member-003.ixp.example.net"
+  },
+  {
+    "address": "198.18.0.18",
+    "arpa": "18.0.18.198.in-addr.arpa.",
+    "aton": "3323068434",
+    "enabled": true,
+    "hostname": "member-006-2.ixp.example.net"
+  },
+  {
+    "address": "198.18.0.19",
+    "arpa": "19.0.18.198.in-addr.arpa.",
+    "aton": "3323068435",
+    "enabled": true,
+    "hostname": "member-011.ixp.example.net"
+  },
+  {
+    "address": "198.18.0.20",
+    "arpa": "20.0.18.198.in-addr.arpa.",
+    "aton": "3323068436",
+    "enabled": true,
+    "hostname": "member-009.ixp.example.net"
+  },
+  {
+    "address": "198.18.0.21",
+    "arpa": "21.0.18.198.in-addr.arpa.",
+    "aton": "3323068437",
+    "enabled": true,
+    "hostname": "member-023.ixp.example.net"
+  },
+  {
+    "address": "198.18.0.22",
+    "arpa": "22.0.18.198.in-addr.arpa.",
+    "aton": "3323068438",
+    "enabled": true,
+    "hostname": "member-010.ixp.example.net"
+  },
+  {
+    "address": "198.18.0.23",
+    "arpa": "23.0.18.198.in-addr.arpa.",
+    "aton": "3323068439",
+    "enabled": true,
+    "hostname": "member-004.ixp.example.net"
+  },
+  {
+    "address": "198.18.0.26",
+    "arpa": "26.0.18.198.in-addr.arpa.",
+    "aton": "3323068442",
+    "enabled": true,
+    "hostname": "member-002.ixp.example.net"
+  },
+  {
+    "address": "198.18.0.27",
+    "arpa": "27.0.18.198.in-addr.arpa.",
+    "aton": "3323068443",
+    "enabled": true,
+    "hostname": "member-008.ixp.example.net"
+  },
+  {
+    "address": "198.18.0.28",
+    "arpa": "28.0.18.198.in-addr.arpa.",
+    "aton": "3323068444",
+    "enabled": true,
+    "hostname": "member-012.ixp.example.net"
+  },
+  {
+    "address": "198.18.0.29",
+    "arpa": "29.0.18.198.in-addr.arpa.",
+    "aton": "3323068445",
+    "enabled": true,
+    "hostname": "member-020.ixp.example.net"
+  },
+  {
+    "address": "198.18.0.62",
+    "arpa": "62.0.18.198.in-addr.arpa.",
+    "aton": "3323068478",
+    "enabled": true,
+    "hostname": "member-022-4.ixp.example.net"
+  }
+]

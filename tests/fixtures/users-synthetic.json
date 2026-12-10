@@ -1,0 +1,98 @@
+[
+ {
+  "id": 1,
+  "custid": 1,
+  "username": "user1",
+  "password": "$2y$10$SYNTHETIC.HASH.NOT.A.REAL.PASSWORD.HASH.000000000000",
+  "email": "noc@ixp.example.net",
+  "authorisedMobile": null,
+  "uid": null,
+  "disabled": 0,
+  "lastupdatedby": 1,
+  "creator": "admin",
+  "name": "IX Operator",
+  "peeringdb_id": null,
+  "extra_attributes": null,
+  "prefs": {
+   "2fa": "synthetic"
+  },
+  "password_fail_count": 0,
+  "no_login_until": null,
+  "password_last_fail_at": null,
+  "logins_throttled_notified_at": null,
+  "created_at": "2024-01-01T00:00:00.000000Z",
+  "updated_at": "2026-12-01T00:00:00.000000Z"
+ },
+ {
+  "id": 10,
+  "custid": 16,
+  "username": "user10",
+  "password": "$2y$10$SYNTHETIC.HASH.NOT.A.REAL.PASSWORD.HASH.000000000000",
+  "email": "anna@member003.example",
+  "authorisedMobile": "+49 000 100010",
+  "uid": null,
+  "disabled": 0,
+  "lastupdatedby": 1,
+  "creator": "admin",
+  "name": "Anna Example",
+  "peeringdb_id": null,
+  "extra_attributes": null,
+  "prefs": {
+   "2fa": "synthetic"
+  },
+  "password_fail_count": 0,
+  "no_login_until": null,
+  "password_last_fail_at": null,
+  "logins_throttled_notified_at": null,
+  "created_at": "2024-01-01T00:00:00.000000Z",
+  "updated_at": "2026-12-01T00:00:00.000000Z"
+ },
+ {
+  "id": 11,
+  "custid": 38,
+  "username": "user11",
+  "password": "$2y$10$SYNTHETIC.HASH.NOT.A.REAL.PASSWORD.HASH.000000000000",
+  "email": "contact-001@example.net",
+  "authorisedMobile": "",
+  "uid": null,
+  "disabled": 0,
+  "lastupdatedby": 1,
+  "creator": "admin",
+  "name": "Bernd Example",
+  "peeringdb_id": null,
+  "extra_attributes": null,
+  "prefs": {
+   "2fa": "synthetic"
+  },
+  "password_fail_count": 0,
+  "no_login_until": null,
+  "password_last_fail_at": null,
+  "logins_throttled_notified_at": null,
+  "created_at": "2024-01-01T00:00:00.000000Z",
+  "updated_at": "2026-12-01T00:00:00.000000Z"
+ },
+ {
+  "id": 12,
+  "custid": 24,
+  "username": "user12",
+  "password": "$2y$10$SYNTHETIC.HASH.NOT.A.REAL.PASSWORD.HASH.000000000000",
+  "email": "carla@member007.example",
+  "authorisedMobile": null,
+  "uid": null,
+  "disabled": 1,
+  "lastupdatedby": 1,
+  "creator": "admin",
+  "name": "Carla Example",
+  "peeringdb_id": null,
+  "extra_attributes": null,
+  "prefs": {
+   "2fa": "synthetic"
+  },
+  "password_fail_count": 0,
+  "no_login_until": null,
+  "password_last_fail_at": null,
+  "logins_throttled_notified_at": null,
+  "created_at": "2024-01-01T00:00:00.000000Z",
+  "updated_at": "2026-12-01T00:00:00.000000Z"
+ }
+]

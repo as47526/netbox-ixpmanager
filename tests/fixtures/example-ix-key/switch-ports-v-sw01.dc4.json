@@ -1,0 +1,20 @@
+{
+  "ports": {
+    "150": {
+      "id": 150,
+      "name": "v-sw01.dc4.rc01",
+      "pi_id": 46,
+      "porttype": 1,
+      "spname-sptype": "v-sw01.dc4.rc01 (Peering)",
+      "type": "Peering"
+    },
+    "151": {
+      "id": 151,
+      "name": "v-sw01.dc4.AS4200000001-01",
+      "pi_id": 47,
+      "porttype": 1,
+      "spname-sptype": "v-sw01.dc4.AS4200000001-01 (Peering)",
+      "type": "Peering"
+    }
+  }
+}

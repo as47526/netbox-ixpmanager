@@ -1,0 +1,1 @@
+{% load helpers i18n %}{% with c=object %}{% if c.port_count %}{{ c.port_count }} × {{ c.port_speed|humanize_speed|default:"?" }}{% if c.port_count > 1 %} = {{ c.speed|humanize_speed|default:"?" }}{% endif %}{% else %}{{ ''|placeholder }}{% endif %}{% endwith %}

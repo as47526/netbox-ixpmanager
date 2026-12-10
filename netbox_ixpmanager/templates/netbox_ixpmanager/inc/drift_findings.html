@@ -1,0 +1,17 @@
+{% load i18n helpers %}
+<div class="card">
+  <h2 class="card-header">{% trans "IXP Manager drift" %}
+    <div class="card-actions">
+      <a href="{% url 'plugins:netbox_ixpmanager:driftfinding_list' %}?object_type_id={{ object_type_id }}&object_id={{ object.pk }}" class="btn btn-ghost-primary btn-sm">{% trans "All" %}</a>
+    </div>
+  </h2>
+  <table class="table table-hover attr-table">
+    {% for f in findings %}
+      <tr>
+        <td>{% badge f.get_severity_display bg_color=f.get_severity_color %}</td>
+        <td><a href="{{ f.get_absolute_url }}">{{ f.get_kind_display }}</a><br><small class="text-muted">{{ f.message }}</small></td>
+        <td>{% badge f.get_status_display bg_color=f.get_status_color %}</td>
+      </tr>
+    {% endfor %}
+  </table>
+</div>

@@ -1,0 +1,8 @@
+{
+  "switch": {
+    "active": true,
+    "hostname": "v-sw01.dc1",
+    "id": 13,
+    "name": "v-sw01.dc1"
+  }
+}

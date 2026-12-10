@@ -1,0 +1,84 @@
+{
+  "ports": {
+    "110": {
+      "id": 110,
+      "name": "sw100-01.dc2.port1",
+      "pi_id": null,
+      "porttype": 1,
+      "spname-sptype": "sw100-01.dc2.port1 (Peering)",
+      "type": "Peering"
+    },
+    "111": {
+      "id": 111,
+      "name": "sw100-01.dc2.port2",
+      "pi_id": null,
+      "porttype": 1,
+      "spname-sptype": "sw100-01.dc2.port2 (Peering)",
+      "type": "Peering"
+    },
+    "112": {
+      "id": 112,
+      "name": "sw100-01.dc2.port3",
+      "pi_id": null,
+      "porttype": 1,
+      "spname-sptype": "sw100-01.dc2.port3 (Peering)",
+      "type": "Peering"
+    },
+    "113": {
+      "id": 113,
+      "name": "sw100-01.dc2.port4",
+      "pi_id": null,
+      "porttype": 1,
+      "spname-sptype": "sw100-01.dc2.port4 (Peering)",
+      "type": "Peering"
+    },
+    "114": {
+      "id": 114,
+      "name": "sw100-01.dc2.port5",
+      "pi_id": null,
+      "porttype": 1,
+      "spname-sptype": "sw100-01.dc2.port5 (Peering)",
+      "type": "Peering"
+    },
+    "115": {
+      "id": 115,
+      "name": "sw100-01.dc2.port6",
+      "pi_id": null,
+      "porttype": 1,
+      "spname-sptype": "sw100-01.dc2.port6 (Peering)",
+      "type": "Peering"
+    },
+    "116": {
+      "id": 116,
+      "name": "sw100-01.dc2.port7",
+      "pi_id": null,
+      "porttype": 1,
+      "spname-sptype": "sw100-01.dc2.port7 (Peering)",
+      "type": "Peering"
+    },
+    "117": {
+      "id": 117,
+      "name": "sw100-01.dc2.port8",
+      "pi_id": null,
+      "porttype": 1,
+      "spname-sptype": "sw100-01.dc2.port8 (Peering)",
+      "type": "Peering"
+    },
+    "118": {
+      "id": 118,
+      "name": "sw100-01.dc2.port9",
+      "pi_id": null,
+      "porttype": 1,
+      "spname-sptype": "sw100-01.dc2.port9 (Peering)",
+      "type": "Peering"
+    },
+    "119": {
+      "id": 119,
+      "name": "sw100-01.dc2.port10",
+      "pi_id": null,
+      "porttype": 1,
+      "spname-sptype": "sw100-01.dc2.port10 (Peering)",
+      "type": "Peering"
+    }
+  }
+}

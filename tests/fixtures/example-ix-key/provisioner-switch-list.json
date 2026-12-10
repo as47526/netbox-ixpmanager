@@ -1,0 +1,88 @@
+{
+  "switches": [
+    {
+      "active": true,
+      "id": 1,
+      "infrastructure": 3,
+      "name": "sw10-01.dc1"
+    },
+    {
+      "active": true,
+      "id": 3,
+      "infrastructure": 3,
+      "name": "sw10-01.dc2"
+    },
+    {
+      "active": true,
+      "id": 4,
+      "infrastructure": 3,
+      "name": "sw10-01.dc3"
+    },
+    {
+      "active": true,
+      "id": 5,
+      "infrastructure": 3,
+      "name": "sw100-01.dc2"
+    },
+    {
+      "active": true,
+      "id": 6,
+      "infrastructure": 3,
+      "name": "sw100-01.dc3"
+    },
+    {
+      "active": true,
+      "id": 7,
+      "infrastructure": 3,
+      "name": "sw40-01.dc3"
+    },
+    {
+      "active": true,
+      "id": 8,
+      "infrastructure": 3,
+      "name": "v-sw01.dc3"
+    },
+    {
+      "active": true,
+      "id": 9,
+      "infrastructure": 3,
+      "name": "sw100-01.dc1"
+    },
+    {
+      "active": false,
+      "id": 10,
+      "infrastructure": 3,
+      "name": "sw10-01.dc4"
+    },
+    {
+      "active": false,
+      "id": 11,
+      "infrastructure": 3,
+      "name": "sw40-01.dc4"
+    },
+    {
+      "active": true,
+      "id": 12,
+      "infrastructure": 3,
+      "name": "sw100-01.dc4"
+    },
+    {
+      "active": true,
+      "id": 13,
+      "infrastructure": 3,
+      "name": "v-sw01.dc1"
+    },
+    {
+      "active": true,
+      "id": 14,
+      "infrastructure": 3,
+      "name": "v-sw01.dc4"
+    },
+    {
+      "active": false,
+      "id": 15,
+      "infrastructure": 3,
+      "name": "v-sw01.dc2"
+    }
+  ]
+}

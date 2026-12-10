@@ -1,0 +1,15 @@
+{
+  "switch": {
+    "active": true,
+    "hostname": "203.0.113.1",
+    "id": 4,
+    "ipv4addr": "203.0.113.1",
+    "lastpolled": "2024-09-18T21:24:56+00:00",
+    "macaddress": "02:00:00:00:00:20",
+    "model": "ex4550-32f",
+    "name": "sw10-01.dc3",
+    "os": "JUNOS",
+    "osversion": "21.4R3",
+    "snmpcommunity": "REDACTED"
+  }
+}

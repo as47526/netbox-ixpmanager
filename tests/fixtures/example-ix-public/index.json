@@ -1,0 +1,26 @@
+{
+  "base_url": "https://ixpm.example.net/",
+  "with_key": false,
+  "switches": [
+    "sw10-01.dc2",
+    "sw10-01.dc1",
+    "sw10-01.dc3",
+    "sw100-01.dc2",
+    "sw100-01.dc1",
+    "sw100-01.dc4",
+    "sw100-01.dc3",
+    "sw40-01.dc3",
+    "v-sw01.dc1",
+    "v-sw01.dc4",
+    "v-sw01.dc3"
+  ],
+  "endpoints": [
+    {
+      "name": "ixf-1.0.json",
+      "path": "api/v4/member-export/ixf/1.0",
+      "status": 200,
+      "bytes": 53163,
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{% extends 'netbox_ixpmanager/ixpmanagerinstance.html' %}
+{% load i18n %}
+
+{% block content %}
+  <div class="row">
+    <div class="col">
+      <div class="card">
+        <h2 class="card-header">{% trans "Mappings of active objects" %}</h2>
+        <table class="table table-hover">
+          <thead>
+            <tr>
+              <th>{% trans "Objects" %}</th>
+              <th>{% trans "Mapping" %}</th>
+              <th class="text-end">{% trans "Total" %}</th>
+              <th class="text-end">{% trans "Mapped" %}</th>
+              <th class="text-end">{% trans "Not mapped on purpose" %}</th>
+              <th class="text-end">{% trans "Open" %}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for row in rows %}
+              <tr>
+                <td>{{ row.model|capfirst }}</td>
+                <td>{{ row.label|capfirst }}</td>
+                <td class="text-end">{{ row.total }}</td>
+                <td class="text-end">{{ row.mapped }}</td>
+                <td class="text-end">{{ row.ignored|default:"" }}</td>
+                <td class="text-end">
+                  {% if row.open %}
+                    <a href="{% url row.url %}?{{ row.params }}" class="badge text-bg-warning">{{ row.open }}</a>
+                  {% else %}0{% endif %}
+                </td>
+              </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+      <p class="text-muted small">
+        {% trans "Open mappings are listed with their suggestions; select rows there and use Review suggestions or Create and map. Nothing is mapped without a confirmation." %}
+        {% trans "Switch ports count only ports in use; ports of a switch that is not mapped on purpose count as not mapped on purpose. Switch ports need a superuser key, contacts the plugin setting contacts." %}
+      </p>
+    </div>
+  </div>
+{% endblock %}
